@@ -1,0 +1,13 @@
+package com.rest.client.exception;
+
+public class InvalidTicketException extends RuntimeException{
+	
+	public InvalidTicketException() {
+		
+	}
+	
+	public InvalidTicketException(String exceptionMessage) {
+		super(exceptionMessage);
+	}
+
+}

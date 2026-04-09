@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: 06-1-message-api
+  config:
+    import: "optional:configserver: http://localhost:6060""
+
+server:
+  port: 6161
+

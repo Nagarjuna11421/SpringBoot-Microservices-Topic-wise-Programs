@@ -1,0 +1,11 @@
+package com.spring.core.beans;
+
+public class DeiselEngine implements Engine {
+
+	@Override
+	public int start() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

@@ -1,0 +1,5 @@
+package com.rest.client.exception;
+
+public class InvalidTciketException {
+
+}

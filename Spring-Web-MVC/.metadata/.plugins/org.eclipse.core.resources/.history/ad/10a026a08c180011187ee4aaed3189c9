@@ -1,0 +1,86 @@
+<%@ taglib prefix="form" uri="http://www.springframework.org/tags/form" %>
+<html>
+	<head>
+	    <title>Enrollment Form</title>
+	    <style>
+	        body{
+	            background-color: aliceblue;
+	        }
+	        #form{
+	            width: 260px;
+	            background-color: rgb(193, 193, 198);
+	            color: rgb(9, 12, 107);
+	            margin: 50px auto;
+	            padding: 10px;
+	            border-radius: 20px;
+	    
+	        }
+			#Clear{
+				color: ;
+				background-color: ;
+				border-radius: 8px;
+				        }
+		#Register{
+			    color: ;
+				background-color: ;
+				border-radius: 8px;
+				margin-right: 10px;
+				        }
+	        #Clear:hover{
+	            color: white;
+	            background-color: gray;
+	            border-radius: 8px;
+	        }
+	        #Register:hover{
+	            color: white;
+	            background-color: blue;
+	            border-radius: 8px;
+	        }
+	    </style>
+	</head>
+<body>
+<!--	<h4>"${msg}"</h4>-->
+	<div id="form">
+	         <h2>Student's Course Enrollment Form</h2>
+	    <form:form action="enroll" method="post" modelAttribute="message">
+			<table>
+			        <tr>
+			          <td>Name:</td>
+			          <td><form:input path="sname" placeholder="Enter Your Name" /></td>
+			        </tr>
+			        <tr>
+			          <td>Email Id:</td>
+			          <td><form:input path="email" placeholder="Enter Your Mail Id" /></td>
+			        </tr>
+			        <tr>
+			          <td>Gender:</td>
+			          <td>
+			            <form:radiobutton path="gender" value="Male" />Male
+			            <form:radiobutton path="gender" value="Female" />Female
+			          </td>
+			        </tr>
+					<tr>
+					  <td>Course:</td>
+					  <td>
+					    <form:select path="course">
+					    <form:option value="">--Select--</form:option>
+						<form:options items="${courses}"/>
+						</form:select>
+					  </td>
+					</tr>
+					<tr>
+					  <td>Timings:</td>
+					  <td>
+					    <form:checkboxes path="timings" items="${timings}"/>
+					  </td>
+					</tr>
+					<tr>
+					  <td id="Register"><button type="submit" value="Register"/></td>
+					  <td id="Clear"><button type="reset" value="Clear"/></td>
+					</tr>
+			      </table>
+	    </form:form>
+	    
+	    </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+package com.data.jpa.oracle.customgen;
+
+import com.data.jpa.oracle.customgen.entity.OrderEntity;
+import com.data.jpa.oracle.customgen.repo.OrderRepo;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.ConfigurableApplicationContext;
+
+@SpringBootApplication
+public class CustomGeneratorSqldeveloperApplication {
+
+    private final OrderRepo orderRepo;
+
+    CustomGeneratorSqldeveloperApplication(OrderRepo orderRepo) {
+        this.orderRepo = orderRepo;
+    }
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(CustomGeneratorSqldeveloperApplication.class, args);
+		OrderRepo orderRepo = context.getBean(OrderRepo.class);
+		
+		OrderEntity orderEntity = new OrderEntity();
+		orderEntity.setOrderName("Samsung TV");
+		orderEntity.setCategory("Electronic");
+		
+		orderRepo.save(orderEntity);
+	}
+
+}

@@ -1,0 +1,30 @@
+server:
+  port: 5555
+
+spring:
+  application:
+    name: 05-API-GATEWAY
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        - id: welcome-service
+          uri: lb://03-Welcome-Api
+          predicates:
+            - Path=/welcome/**
+        
+        - id: greet-service
+          uri: lb://04-Greet-Api
+          predicates:
+            - Path=/greet/**
+          filters:
+            - StripPrefix=1
+
+# Eureka Configuration
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

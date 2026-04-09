@@ -1,0 +1,15 @@
+package com.spring.rest.irctc.model;
+
+public class Passanager {
+	
+	private String firstName;
+	
+	private String lastName;
+	
+	private String from;
+	
+	private String to;
+	
+	private String dateOfJourney;
+
+}

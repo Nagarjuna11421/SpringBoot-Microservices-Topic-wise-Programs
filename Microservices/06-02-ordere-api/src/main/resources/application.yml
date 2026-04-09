@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: order
+  config:
+    import: "optional:configserver:http://localhost:6060"
+server:
+  port: 6262

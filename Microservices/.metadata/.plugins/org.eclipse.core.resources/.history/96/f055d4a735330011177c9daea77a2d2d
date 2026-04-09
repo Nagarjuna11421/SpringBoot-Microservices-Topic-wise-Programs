@@ -1,0 +1,5 @@
+package com.sbms.constants;
+
+public class KafkaProducerConstants {
+
+}

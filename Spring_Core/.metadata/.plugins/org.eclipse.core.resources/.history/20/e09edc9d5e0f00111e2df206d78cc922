@@ -1,0 +1,11 @@
+package com.spring.core.beans;
+
+public class PetrolEngine implements Engine {
+
+	@Override
+	public int start() {
+		System.out.println("Petrol engine is started.");
+		return 1;
+	}
+
+}

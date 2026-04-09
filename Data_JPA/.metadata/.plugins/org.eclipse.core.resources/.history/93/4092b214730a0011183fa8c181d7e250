@@ -1,0 +1,22 @@
+package com.data.jpa.mapping;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.ConfigurableApplicationContext;
+
+import com.data.jpa.mapping.entity.Course;
+import com.data.jpa.mapping.entity.Student;
+
+@SpringBootApplication
+public class ManyToManyMappingApplication {
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(ManyToManyMappingApplication.class, args);
+		
+		Student student = new Student();
+		
+		Course course = new Course();
+	}
+
+}

@@ -1,0 +1,12 @@
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="org.springframework.web.servlet.ModelAndView"><rhs name\="org.springframework.web.servlet.ModelAndView"/></lhs><lhs name\="java.util.Collection"><rhs name\="java.util.ArrayList"/></lhs><lhs name\="java.lang.Iterable"><rhs name\="java.util.ArrayList"/></lhs><lhs name\="java.util.List"><rhs name\="java.util.ArrayList"/></lhs><lhs name\="com.spring.web.binding.Student"><rhs name\="com.spring.web.binding.Student"/></lhs><lhs name\="com.spring.web.entity.StudentEntity"><rhs name\="com.spring.web.entity.StudentEntity"/></lhs><lhs name\="com.nagaitech.schedule.management.entity.StudentEntity"><rhs name\="com.nagaitech.schedule.management.entity.StudentEntity"/></lhs><lhs name\="org.springframework.mail.MailMessage"><rhs name\="org.springframework.mail.SimpleMailMessage"/></lhs><lhs name\="org.springframework.mail.SimpleMailMessage"><rhs name\="org.springframework.mail.SimpleMailMessage"/></lhs><lhs name\="org.springframework.mail.javamail.MimeMessageHelper"><rhs name\="org.springframework.mail.javamail.MimeMessageHelper"/></lhs><lhs name\="jakarta.mail.internet.MimePart"><rhs name\="jakarta.mail.internet.MimeMessage"/></lhs><lhs name\="jakarta.mail.Part"><rhs name\="jakarta.mail.internet.MimeMessage"/></lhs><lhs name\="jakarta.mail.Message"><rhs name\="jakarta.mail.internet.MimeMessage"/></lhs><lhs name\="jakarta.mail.internet.MimeMessage"><rhs name\="jakarta.mail.internet.MimeMessage"/></lhs></history>
+content_assist_number_of_computers=14
+content_assist_proposals_background=255,255,255
+content_assist_proposals_foreground=0,0,0
+eclipse.preferences.version=1
+org.eclipse.jdt.internal.ui.navigator.layout=2
+org.eclipse.jdt.internal.ui.navigator.librariesnode=true
+org.eclipse.jdt.ui.formatterprofiles.version=23
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true

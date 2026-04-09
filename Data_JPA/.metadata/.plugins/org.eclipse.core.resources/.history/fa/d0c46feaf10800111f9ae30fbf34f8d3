@@ -1,0 +1,44 @@
+package com.data.jpa.mapping;
+
+import com.data.jpa.mapping.entity.PersonEntity;
+import com.data.jpa.mapping.entity.VoterEntity;
+import com.data.jpa.mapping.repo.PersonRepo;
+
+import java.time.LocalDate;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.ConfigurableApplicationContext;
+
+@SpringBootApplication
+public class OneToOneMappingApplication {
+
+    private final PersonRepo personRepo;
+
+
+    OneToOneMappingApplication(PersonRepo personRepo) {
+        this.personRepo = personRepo;
+    }
+
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(OneToOneMappingApplication.class, args);
+		
+		VoterEntity voterDetails = new VoterEntity();
+		voterDetails.setVoterIdNo("TISI736182");
+		voterDetails.setIssueDate(LocalDate.of(02017,04,27));
+		
+		PersonEntity person = new PersonEntity();
+		person.setPName("Nagarjuna");
+		person.setMobileNo(9959120334l);
+		person.setAadhaarNo(450479900942l);
+		person.setVoterDetails(voterDetails);
+		
+		PersonRepo personRepo = context.getBean(PersonRepo.class);
+		
+		personRepo.save(person);
+		
+	}
+
+}

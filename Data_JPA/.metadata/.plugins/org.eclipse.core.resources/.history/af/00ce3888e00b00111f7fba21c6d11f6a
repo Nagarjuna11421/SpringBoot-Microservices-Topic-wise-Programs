@@ -1,0 +1,16 @@
+package com.jpa.spring.profiles.entity;
+
+import jakarta.persistence.Entity;
+import lombok.Data;
+
+@Data
+@Entity
+
+public class Coach {
+	
+	private Integer cId;
+	
+	private String cName;
+	
+
+}

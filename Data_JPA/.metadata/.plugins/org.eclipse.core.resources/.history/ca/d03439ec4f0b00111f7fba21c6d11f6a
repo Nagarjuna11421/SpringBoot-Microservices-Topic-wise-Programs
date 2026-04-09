@@ -1,0 +1,22 @@
+package com.h2db.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+
+import com.h2db.service.IUserService;
+
+@Controller
+public class UserController {
+	
+	@Autowired
+	IUserService userService;
+	
+	public String getMessage() {
+		
+		String message = userService.getMessage();
+		
+		return message;
+	}
+	
+
+}

@@ -1,0 +1,34 @@
+package com.sbms.rest;
+
+import com.sbms.porperties.AppProperties;
+
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class DataRestController {
+
+    private final AppProperties appProperties;
+
+    DataRestController(AppProperties appProperties) {
+        this.appProperties = appProperties;
+    }
+	
+    @GetMapping("/data")
+    @CircuitBreaker(fallbackMethod = "getDataFromDB", name = "nagarjuna")
+	public String getDataFromRedis() {
+		System.out.println("Data comes from Redis");
+		
+		return"Data comes from Redis";
+		
+	}
+	
+	public String getDataFromDB() {
+		System.out.println("Data comes from DB");
+		
+		return "Data comes from DB";
+	}
+
+}

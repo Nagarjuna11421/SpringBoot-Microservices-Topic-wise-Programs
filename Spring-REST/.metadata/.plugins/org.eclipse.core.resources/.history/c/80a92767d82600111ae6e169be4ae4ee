@@ -1,0 +1,9 @@
+package com.rest.client.exception;
+
+public class InvalidTciketException extends RuntimeException{
+	
+	public InvalidTciketException(String exceptionMessage) {
+		super(exceptionMessage);
+	}
+
+}

@@ -1,0 +1,82 @@
+package com.spring.web.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+import org.springframework.web.servlet.ModelAndView;
+
+@Controller
+public class MesssageController {
+	
+	@GetMapping("msg-1")
+	public ModelAndView getMessage1() {
+		ModelAndView mav = new ModelAndView();
+		
+		mav.addObject("message","Message-1");
+		
+		mav.setViewName("display");
+		int a = 10/0;
+		return mav;
+	}
+	
+	@GetMapping("msg-2")
+	public ModelAndView getMessage2() {
+		ModelAndView mav = new ModelAndView();
+		
+		mav.addObject("message","Message-2");
+		
+		mav.setViewName("display");
+		
+		return mav;
+	}
+	
+	@GetMapping("msg-3")
+	public ModelAndView getMessage3() {
+		ModelAndView mav = new ModelAndView();
+		
+		mav.addObject("message","Message-3");
+		
+		mav.setViewName("display");
+		
+		// wantedly written code for NPE
+		String name =null;
+		char[] charArray = name.toCharArray();
+		charArray.getClass();
+		
+		return mav;
+	}
+	
+	
+	@GetMapping("/display-1")
+	@ResponseBody
+	public String displayMsg1() {
+		
+		return "Welcome to Exception Sessions-1";
+	}
+	
+	@GetMapping("/display-2")
+	@ResponseBody
+	public String displayMsg2() {
+		// AIOB-Exception
+		int[] num = {1,2,3};
+		int element = num[4];
+		
+		return "Welcome to Exception Sessions-1";
+	}
+	
+	
+	@ExceptionHandler(value = ArithmeticException.class)
+	public ModelAndView handleArithmeticExprtion(ArithmeticException exception) {
+		
+		ModelAndView modelAndView = new ModelAndView();
+		
+		String message = exception.getMessage();
+		
+		modelAndView.setViewName("page");
+		
+		return modelAndView;
+	
+	}
+
+}

@@ -1,0 +1,29 @@
+package com.spring.rest.client.server;
+
+import org.jspecify.annotations.Nullable;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.client.RestTemplate;
+
+import com.spring.rest.client.model.Order;
+
+@Service
+public class OrderService {
+	
+	private static final String SERVER_APP_ORDER_BOOKING_URL="http://localhost:8080/order";
+	
+	public Order bookOrder(Order order) {
+		
+		RestTemplate restTemplate = new RestTemplate();
+		//postForEntity(url, RequestObject, ResponseInwhichClass)
+		ResponseEntity<Order> postForEntity = restTemplate.postForEntity(SERVER_APP_ORDER_BOOKING_URL, order, Order.class);
+		
+		
+		Order orderResp = postForEntity.getBody();
+		
+		return orderResp;
+	}
+
+}

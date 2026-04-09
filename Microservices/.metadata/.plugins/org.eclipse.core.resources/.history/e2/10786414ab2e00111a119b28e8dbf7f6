@@ -1,0 +1,36 @@
+package com.sbms.filter;
+import org.springframework.cloud.gateway.filter.GatewayFilterChain;
+import org.springframework.cloud.gateway.filter.GlobalFilter;
+import org.springframework.http.server.reactive.ServerHttpRequest;
+import org.springframework.stereotype.Component;
+import org.springframework.web.server.ServerWebExchange;
+
+import reactor.core.publisher.Mono;
+
+@Component
+public class MyAppFilter implements GlobalFilter{
+
+    private static final String SECRET_HEADER = "X-Secret-Code";
+    private static final String VALID_CODE = "my-secret-123";
+
+
+	@Override
+	public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {
+		 // 1. Get the secret code from incoming headers
+        String userSecret = exchange.getRequest().getHeaders().getFirst(SECRET_HEADER);
+
+        // 2. Validate the code
+        if (userSecret == null || !userSecret.equals(VALID_CODE)) {
+            // Block the request if invalid
+            exchange.getResponse().setStatusCode(null);
+            return exchange.getResponse().setComplete();
+        }
+
+        // 3. If valid, add your INTERNAL gateway token and continue
+        ServerHttpRequest modifiedRequest = exchange.getRequest().mutate()
+                .header("X-Gateway-Token", "Secret-Value")
+                .build();
+
+        return chain.filter(exchange.mutate().request(modifiedRequest).build());
+	}
+}

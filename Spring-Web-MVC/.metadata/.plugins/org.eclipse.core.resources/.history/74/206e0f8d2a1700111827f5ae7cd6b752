@@ -1,0 +1,12 @@
+package com.spring.web.form.binding;
+
+public class User {
+	
+	private String name;
+	private Integer age;
+	private String email;
+	private String gender;
+	
+	
+
+}

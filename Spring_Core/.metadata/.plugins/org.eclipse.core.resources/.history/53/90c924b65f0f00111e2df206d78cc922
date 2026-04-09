@@ -1,0 +1,11 @@
+package com.spring.core.beans;
+
+public class DeiselEngine implements Engine {
+
+	@Override
+	public int start() {
+		System.out.println("Deisel engine is started.");
+		return 0;
+	}
+
+}

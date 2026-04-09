@@ -1,0 +1,7 @@
+1772703067264	Rename field 'name'
+1772706994675	Rename resource 'student_view_files'
+1772707122673	Rename resource 'student-view-files'
+1772707844625	Rename resource 'enrollment.jsp'
+1772713742350	Extract method 'loadFormData'
+1772806446306	Rename resource 'enroll.jsp'
+1772806775758	Rename resource 'updateForm'

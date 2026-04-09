@@ -1,0 +1,14 @@
+package com.spring.web.entity;
+
+import jakarta.annotation.Generated;
+import lombok.Data;
+
+@Data
+@Entity
+public class Student {
+//	@Id
+//	@Generated(strategy = GenerationType.IDENTITY)
+	private Integer sno;
+	private String 
+
+}

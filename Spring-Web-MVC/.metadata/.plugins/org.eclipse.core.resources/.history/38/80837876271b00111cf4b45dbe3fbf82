@@ -1,0 +1,9 @@
+package com.nagaitech.schedule.management.service;
+
+import com.nagaitech.schedule.management.vo.StudentVo;
+
+public interface StudentService {
+	
+	public void saveStudent(StudentVo studentVo);
+
+}

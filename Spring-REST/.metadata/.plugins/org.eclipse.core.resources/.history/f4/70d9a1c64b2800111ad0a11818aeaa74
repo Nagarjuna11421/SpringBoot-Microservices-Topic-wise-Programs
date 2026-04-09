@@ -1,0 +1,5 @@
+package com.spring.data.rest.config;
+
+public class BookConfigurer {
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;01-JAX-B-App-Xml-Data&apos; to &apos;01-JAX-B-App-JAXB-Xml-Data&apos;" description="Rename resource &apos;01-JAX-B-App-Xml-Data&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/01-JAX-B-App-Xml-Data" name="01-JAX-B-App-JAXB-Xml-Data" stamp="1773837855952" updateReferences="true"/>
+</session>

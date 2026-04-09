@@ -1,0 +1,9 @@
+package com.spring.rest.exception.handler;
+
+public class TicketNotFoundException extends Exception{
+	
+	public TicketNotFoundException(String exceptionMsg) {
+		super(exceptionMsg);
+	}
+
+}

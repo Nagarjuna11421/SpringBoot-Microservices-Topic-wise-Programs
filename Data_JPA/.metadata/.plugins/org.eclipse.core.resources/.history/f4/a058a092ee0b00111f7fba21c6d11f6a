@@ -1,0 +1,7 @@
+package com.jpa.spring.profiles.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CoachRepo extends JpaRepository<T, ID> {
+
+}

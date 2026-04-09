@@ -1,0 +1,5 @@
+spring.application.name=01-sb-app
+
+spring.main.banner-mode=console
+spring.banner.location= classpath:pic1.gif
+

@@ -1,0 +1,9 @@
+spring.application.name=01-sb-app
+
+spring.main.banner-mode=console
+# text file
+#spring.banner.location= classpath:a.txt
+
+#image file
+#spring.banner.image.location=classpath:balaji.jpg
+

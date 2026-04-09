@@ -1,0 +1,12 @@
+package com.spring.core.beans;
+
+
+
+public class Test {
+	
+	 public static void main(String[] args) {
+		 
+	Resource rs =new ClassPathResource("bean.xml");
+	 }
+
+}

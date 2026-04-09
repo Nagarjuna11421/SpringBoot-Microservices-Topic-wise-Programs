@@ -1,0 +1,5 @@
+package com.nagaitech.schedule.management.controller;
+
+public class LoginController {
+
+}

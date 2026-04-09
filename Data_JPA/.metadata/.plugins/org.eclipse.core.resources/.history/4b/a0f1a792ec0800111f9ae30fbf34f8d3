@@ -1,0 +1,9 @@
+package com.data.jpa.mapping;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.data.jpa.mapping.entity.PersonEntity;
+
+public interface PersonRepo extends JpaRepository<PersonEntity, Integer>{
+
+}

@@ -1,0 +1,13 @@
+package com.spring.core.beans;
+
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.core.io.Resource;
+
+public class Test {
+	
+	 public static void main(String[] args) {
+		 
+	Resource rs =new ClassPathResource("bean.xml");
+	 }
+
+}

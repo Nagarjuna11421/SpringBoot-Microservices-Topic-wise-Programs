@@ -1,0 +1,23 @@
+package com.sbms.restcontroller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.sbms.entity.Employee;
+import com.sbms.repository.EmployeeRepo;
+
+@RestController
+public class EmployeeRestController {
+	
+	@Autowired
+	private EmployeeRepo repo;
+	
+	public String saveEmp(@RequestBody Employee emp) {
+		
+		repo.(emp);
+		
+		return "Employee saved.";
+	}
+
+}

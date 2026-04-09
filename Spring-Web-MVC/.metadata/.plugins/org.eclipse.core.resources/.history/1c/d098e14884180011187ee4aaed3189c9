@@ -1,0 +1,39 @@
+package com.spring.web.controller;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.spring.web.binding.Student;
+
+@Controller
+public class StudentController {
+	
+	@GetMapping("/")
+	public String loadForm(Student student, Model model) {
+		
+		List<String> courseList = new ArrayList<>();
+		courseList.add("JAVA");
+		courseList.add("PYTHON");
+		courseList.add(".NET");
+		courseList.add("AWS");
+		courseList.add("LINUX");
+		
+		List<String> timings  = new ArrayList<>();
+		timings.add("Morning");
+		timings.add("Afternoon");
+		timings.add("Evening");
+		
+		
+		
+		
+		model.addAttribute("courses",courseList);
+		model.addAttribute("timings",timings);
+		model.addAttribute("message", student);
+		return "enroll";
+	}
+
+}

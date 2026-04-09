@@ -1,0 +1,3 @@
+spring.application.name=05-API-GATEWAY
+spring.cloud.gateway.routes[0].id=welcome-api
+spring.cloud.gateway.routes[0].uri=lb://03-Welcome-Api

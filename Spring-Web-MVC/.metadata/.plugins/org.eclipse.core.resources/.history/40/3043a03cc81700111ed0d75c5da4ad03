@@ -1,0 +1,17 @@
+spring.application.name=01-spring-web-mvc-student
+
+server.port=8081
+
+spring.datasource.url= jdbc:oracle:thin:@localhost:1521:orcl
+spring.datasource.username= naga
+spring.datasource.password= naga
+
+spring.jpa.database-platform=org.hibernate.dialect.OracleDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+#server.servlet.context-path=/student
+
+spring.mvc.view.prefix=/webfile-views/
+spring.mvc.view.suffix=.jsp
+

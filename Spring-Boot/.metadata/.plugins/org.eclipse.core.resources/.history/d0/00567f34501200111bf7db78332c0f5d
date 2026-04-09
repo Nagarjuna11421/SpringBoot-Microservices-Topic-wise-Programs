@@ -1,0 +1,3 @@
+spring.application.name=01-sb-app
+
+spring.banner.location= D:\SBMS_Practice\Spring-Boot\01-sb-app\src\main\resources\b.txt

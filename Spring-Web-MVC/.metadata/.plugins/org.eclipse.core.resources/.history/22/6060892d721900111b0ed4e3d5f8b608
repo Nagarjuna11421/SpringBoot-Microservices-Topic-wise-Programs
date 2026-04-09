@@ -1,0 +1,8 @@
+<form:form action="enroll/" method="post" modelAttribute="student">
+    <!-- CRITICAL: Hidden field to hold the auto-generated sno -->
+    <form:hidden path="sno" />
+    
+    <table>
+        <!-- rest of your table rows -->
+    </table>
+</form:form>

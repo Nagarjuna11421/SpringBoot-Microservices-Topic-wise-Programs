@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: message # message is a service and it's propertires file available in git repo
+  config:
+    import: "optional:configserver:http://localhost:6060"
+
+server:
+  port: 6161
+

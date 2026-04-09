@@ -1,0 +1,22 @@
+package com.nagaitech.schedule.management.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.nagaitech.schedule.management.vo.LoginVo;
+
+@Controller
+public class LoginController {
+
+	@PostMapping("/home/student")
+	public String validateLoagin(@ModelAttribute("login") LoginVo login) {
+		
+		
+		
+		
+		return "";
+	}
+
+}

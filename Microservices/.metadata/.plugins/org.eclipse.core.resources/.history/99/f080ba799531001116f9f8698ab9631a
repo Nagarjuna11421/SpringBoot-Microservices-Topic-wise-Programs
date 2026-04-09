@@ -1,0 +1,12 @@
+package com.sbms.porperties;
+
+import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.stereotype.Component;
+
+@EnableConfigurationProperties
+@Component
+@ConfigurationProperties
+public class AppProperties {
+
+}

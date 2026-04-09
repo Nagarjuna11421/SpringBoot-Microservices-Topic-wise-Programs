@@ -1,0 +1,5 @@
+package com.spring.rest.model.restcontroller;
+
+public class TikcetRestController {
+
+}

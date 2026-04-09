@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<meta charset="ISO-8859-1"> 	
+		<title>error</title>
+		<style>
+			body{
+				background-color: azure;
+			}
+			div{
+				width: 600px;
+				margin: 80px auto;
+				padding: 10px;
+				background-color: rgb(233, 233, 233);
+				border-radius: 15px;
+				box-shadow: 10px ;
+				
+			}
+			h1{
+				color: rgb(255, 128, 0);
+				background-color:rgb(233, 233, 233);
+			}
+		</style>
+	</head>
+	<body>
+		<div>
+			<h1>Oops.......<br> Some problem occured. Please try after some time</h1>
+		</div>
+	</body>
+</html>

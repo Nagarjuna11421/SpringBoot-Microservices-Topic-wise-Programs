@@ -1,0 +1,22 @@
+package com.data.jpa.mapping;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import com.data.jpa.mapping.entity.User;
+import com.data.jpa.mapping.repo.Order;
+
+@SpringBootApplication
+public class OneToManyMappingApplication {
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(OneToManyMappingApplication.class, args);
+		
+		User user = new User();
+		
+		
+		Order order = new Order();
+		
+	}
+
+}

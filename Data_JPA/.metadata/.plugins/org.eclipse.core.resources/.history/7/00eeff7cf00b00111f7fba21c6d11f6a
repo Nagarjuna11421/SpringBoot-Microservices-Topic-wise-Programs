@@ -1,0 +1,6 @@
+spring.application.name=spring-profiles-demo
+
+
+#spring.profiles.active=uat
+
+spring.profiles.active= dev

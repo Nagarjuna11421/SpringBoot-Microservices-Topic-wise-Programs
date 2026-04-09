@@ -1,0 +1,65 @@
+package com.data.jpa.mapping;
+
+import java.time.LocalDate;
+import java.util.Arrays;
+import java.util.List;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import com.data.jpa.mapping.entity.User;
+import com.data.jpa.mapping.repo.UserRepo;
+import com.data.jpa.mapping.entity.Order;
+
+@SpringBootApplication
+public class OneToManyMappingApplication {
+
+    private final UserRepo userRepo;
+
+    OneToManyMappingApplication(UserRepo userRepo) {
+        this.userRepo = userRepo;
+    }
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(OneToManyMappingApplication.class, args);
+		
+		Order order = new Order();
+		order.setOrderName("IPhone 17 Pro");
+		order.setOrderedDate(LocalDate.of(2026, 1, 15)); // LocalDate.of(int, int, int) used to set date (year, month, day)
+		order.setOrderCategory("Electronics");
+		
+		
+		Order order1 = new Order();
+		order1.setOrderName("IPhone 17 Pro");
+		order1.setOrderedDate(LocalDate.of(2026, 1, 15));
+		order1.setOrderCategory("Electronics");
+		
+		Order order2 = new Order();
+		order2.setOrderName("IPhone 17 Pro");
+		order2.setOrderedDate(LocalDate.of(2026, 1, 15)); 
+		order2.setOrderCategory("Electronics");
+		
+		Order order3 = new Order();
+		order3.setOrderName("IPhone 17 Pro");
+		order3.setOrderedDate(LocalDate.of(2026, 1, 15)); 
+		order3.setOrderCategory("Electronics");
+		
+		// conevert order obj into list of obj
+		List<Order> oderList = Arrays.asList(order);
+		
+		User user = new User();
+		user.setMobileNo(9959120334L);
+		user.setUserName("NAGARJUNA BATHULA");
+		order3.setUser(user);
+		user.setOrders(oderList);
+		
+		UserRepo userRepo = context.getBean(UserRepo.class);
+		
+		userRepo.save(user);
+		
+		
+		
+		
+	}
+
+}

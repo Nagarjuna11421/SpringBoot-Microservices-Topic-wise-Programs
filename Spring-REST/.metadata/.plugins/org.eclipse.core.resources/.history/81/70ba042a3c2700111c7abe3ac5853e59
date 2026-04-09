@@ -1,0 +1,20 @@
+package com.spring.rest.irctc.restcontroller;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.RequestEntity;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.spring.rest.irctc.model.Order;
+
+@RestController
+public class OrderRestController {
+	
+	public ResponseEntity<Order> bookOrder(@RequestBody Order order){
+		
+		
+		return new ResponseEntity<Order>(order, HttpStatus.CREATED);
+	}
+
+}

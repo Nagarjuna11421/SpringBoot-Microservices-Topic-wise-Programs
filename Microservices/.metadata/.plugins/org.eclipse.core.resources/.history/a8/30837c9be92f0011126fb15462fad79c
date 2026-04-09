@@ -1,0 +1,14 @@
+package com.sbms.restcontroller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class OrderRestController {
+
+	private String msg;
+	
+	public String getMessage() {
+		
+		return msg;
+	}
+}

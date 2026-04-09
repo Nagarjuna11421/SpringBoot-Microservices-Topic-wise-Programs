@@ -1,0 +1,25 @@
+package com.spring.web.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.spring.web.binding.Product;
+
+@Controller
+public class ProductController {
+	
+	@GetMapping("/")
+	public String loadForm(Model model) {
+		model.addAttribute("product",new Product());
+		return "productfile";
+	}
+
+	
+	public String handleSubmitForm(Product product, Model model) {
+		
+		model.addAttribute("message","product saved successfully.");
+		
+		return "displayfile";
+	}
+}

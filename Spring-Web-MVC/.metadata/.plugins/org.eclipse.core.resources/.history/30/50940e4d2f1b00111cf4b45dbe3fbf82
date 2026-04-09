@@ -1,0 +1,222 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Enrollment Form</title>
+    <!-- Use a modern font and CSS variables for easy theming -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet" />
+    <style>
+      :root {
+        --primary: #3498db;
+        --primary-dark: #2980b9;
+        --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        --error-red: #e74c3c;
+      }
+
+      body {
+        background: var(--bg-gradient);
+        font-family: "Inter", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      #form-container {
+        width: 100%;
+		margin-top: 10px;
+        max-width: 400px;
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease;
+      }
+
+      #form-container:hover {
+        transform: translateY(-5px);
+      }
+
+      h2 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+
+      /* Modern Stacked Layout */
+      .form-group {
+        margin-bottom: 1.2rem;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #555;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="password"],
+      input[type="number"] {
+        width: 100%;
+        padding: 12px;
+        border: 1.5px solid #eee;
+        border-radius: 8px;
+        box-sizing: border-box;
+        transition: border-color 0.2s;
+      }
+
+      input:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+      }
+
+      /* Error Styling */
+      .is-invalid {
+        border-color: var(--error-red) !important;
+      }
+      .error-msg {
+        color: var(--error-red);
+        font-size: 0.8rem;
+        margin-top: 4px;
+      }
+
+      .radio-group {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        padding-top: 5px;
+      }
+
+      .btn-container {
+        display: flex;
+        gap: 12px;
+        margin-top: 2rem;
+      }
+
+      button {
+        flex: 1;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.2s;
+      }
+
+      .btn-register {
+        background: var(--primary);
+        color: white;
+      }
+      .btn-register:hover {
+        background: var(--primary-dark);
+      }
+      .btn-clear {
+        background: #edeff2;
+        color: #7f8c8d;
+      }
+
+      .view-link {
+        display: block;
+        text-align: center;
+        margin-top: 1.5rem;
+        text-decoration: none;
+        color: var(--primary);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+	
+	<div id="">
+	    <h2 th:text="${message}"  style="color: green;width: 600px; background: #e6fffa; border: 1px solid #38a169; padding: 10px; margin:10px auto; border-radius: 5px;"></h2>
+	</div>
+
+    <div id="form-container">
+      <h2>Registraion Details</h2>
+
+      <form th:action="@{/submit-form}" th:object="${student}" method="post">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input
+            type="text"
+            th:field="*{studentName}"
+            placeholder="John Doe"
+            th:errorclass="is-invalid"
+			required
+          />
+          <div
+            class="error-msg"
+            th:if="${#fields.hasErrors('studentName')}"
+            th:errors="*{studentName}"
+          ></div>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input
+            type="email"
+            th:field="*{email}"
+            placeholder="john@example.com"
+            th:errorclass="is-invalid"
+			required
+          />
+          <div
+            class="error-msg"
+            th:if="${#fields.hasErrors('email')}"
+            th:errors="*{email}"
+			required
+          ></div>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input
+            type="password"
+            th:field="*{pazzword}"
+            placeholder="••••••••"
+            th:errorclass="is-invalid"
+			required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Mobile Number</label>
+          <input type="number" th:field="*{mobile}" placeholder="9876543210" required />
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label
+              ><input type="radio" th:field="*{gender}" value="Male" required/>
+              Male</label
+            >
+            <label
+              ><input type="radio" th:field="*{gender}" value="Female" required/>
+              Female</label
+            >
+          </div>
+        </div>
+
+        <div class="btn-container">
+          <button type="submit" class="btn-register">Register Now</button>
+          <button
+            type="reset"
+            class="btn-clear"
+            onclick="return confirm('Reset form?');"
+          >
+            Clear
+          </button>
+        </div>
+      </form>
+
+      <a th:href="@{/login}" class="view-link"><span>Already have an account?</span> Login</a>
+    </div>
+  </body>
+</html>

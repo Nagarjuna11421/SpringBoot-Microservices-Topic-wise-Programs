@@ -1,0 +1,3 @@
+spring.application.name=06-rest-client-development
+
+server.port=8082

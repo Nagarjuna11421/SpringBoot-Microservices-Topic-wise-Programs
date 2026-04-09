@@ -1,0 +1,22 @@
+package com.spring.data.rest.model.entity;
+
+import org.springframework.boot.persistence.autoconfigure.EntityScan;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
+import lombok.Data;
+
+@Data
+@Entity
+public class BookEntity {
+	@Id
+	private Integer bookId;
+	@NotNull
+	private String BookName;
+	@NotEmpty
+	private Double price;
+
+
+}

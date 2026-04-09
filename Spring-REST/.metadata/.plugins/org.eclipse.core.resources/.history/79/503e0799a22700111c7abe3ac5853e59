@@ -1,0 +1,5 @@
+package com.spring.rest.client.server;
+
+public class OrderServiceWithWebClient {
+
+}

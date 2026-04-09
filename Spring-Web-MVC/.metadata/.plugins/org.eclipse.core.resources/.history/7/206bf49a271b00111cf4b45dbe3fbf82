@@ -1,0 +1,18 @@
+package com.nagaitech.schedule.management.service.impl;
+
+import com.nagaitech.schedule.management.repo.StudentRepository;
+import com.nagaitech.schedule.management.service.StudentService;
+import com.nagaitech.schedule.management.vo.StudentVo;
+
+public class StudentServiceImpl implements StudentService{
+
+	private StudentRepository studentRepository;
+	
+	@Override
+	public void saveStudent(StudentVo studentVo) {
+		
+		
+		
+	}
+
+}

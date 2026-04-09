@@ -1,0 +1,36 @@
+package com.h2db;
+
+import java.util.Arrays;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.ConfigurableApplicationContext;
+
+import com.h2db.entity.UserEntity;
+import com.h2db.entity.UserRepo;
+import com.h2db.repo.UserRepo;
+
+@SpringBootApplication
+public class H2DatabaseApplication {
+
+    
+
+	public static void main(String[] args) {
+		ApplicationContext context = SpringApplication.run(H2DatabaseApplication.class, args);
+		
+		UserRepo userRepo = context.getBean(UserRepo.class);
+		
+		UserEntity user1 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user2 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user3 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user4 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user5 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user6 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		UserEntity user7 = new UserEntity(01,"NAGARJUNA",9959120334L);
+		
+		userRepo.saveAll(Arrays.asList(user1, user2, user3, user4, user5, user6, user7));
+	
+	}
+
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="jpa"/>
+			<item value="com.fasterxml.jackson.dataformat"/>
+			<item value="&lt;dependency&gt;&#x0A;   &lt;groupId&gt;com.fasterxml.jackson.dataformat&lt;/groupId&gt;&#x0A;    &lt;artifactId&gt;jackson-dataformat-xml&lt;/artifactId&gt;&#x0A;&lt;/dependency&gt;&#x0A;"/>
+			<item value="&lt;dependency&gt;"/>
+			<item value="co"/>
+			<item value="java"/>
+		</list>
+	</section>
+</section>

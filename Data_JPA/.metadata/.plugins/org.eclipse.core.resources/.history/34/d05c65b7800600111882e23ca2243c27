@@ -1,0 +1,5 @@
+package com.data.jpa.oracle.customgen.generator;
+
+public class OrderIdGenerator {
+
+}

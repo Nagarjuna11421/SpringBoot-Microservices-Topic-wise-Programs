@@ -1,0 +1,5 @@
+package com.data.jpa.mapping;
+
+public interface PersonRepo {
+
+}

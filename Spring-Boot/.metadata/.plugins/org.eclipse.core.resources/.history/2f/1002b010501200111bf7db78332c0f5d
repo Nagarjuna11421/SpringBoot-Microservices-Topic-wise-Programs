@@ -1,0 +1,3 @@
+spring.application.name=01-sb-app
+
+spring.banner.location= .\b.txt

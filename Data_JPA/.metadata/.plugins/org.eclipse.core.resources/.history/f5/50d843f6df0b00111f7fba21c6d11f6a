@@ -1,0 +1,17 @@
+
+
+server:
+  port: 9092
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/jpa_mapping
+
+= root
+
+=Root
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql= true
+    username: 
+    password: 

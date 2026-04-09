@@ -1,0 +1,24 @@
+package com.data.jpa.mapping.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+@Entity
+@Table(name="PERSON_TAB")
+public class PersonEntity{
+	
+	private Integer pNo;
+	
+	private String pName;
+	
+	private Long adhar;
+	
+	private Long mobileNo;
+	
+	private VoterEntity voter;
+	
+}

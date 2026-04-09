@@ -1,0 +1,53 @@
+package com.nagaitech.schedule.management.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.servlet.ModelAndView;
+
+import com.nagaitech.schedule.management.vo.LoginVo;
+import com.nagaitech.schedule.management.vo.StudentVo;
+
+
+@Controller
+public class StudentController {
+	
+	@GetMapping("/")
+	public ModelAndView loadHomePage() {
+		
+		ModelAndView modelAndView = new ModelAndView();
+		
+	//	modelAndView.addObject("student", "");
+		
+		modelAndView.setViewName("homepage");
+		return modelAndView;
+		
+	}
+	@GetMapping("/home")
+	public ModelAndView loadHomePageAgain() {
+		
+		ModelAndView modelAndView = new ModelAndView();
+		
+		//modelAndView.addObject("student", student);
+		
+		modelAndView.setViewName("homepage");
+		return modelAndView;
+		
+	}
+	
+	@GetMapping("/login")
+	public String toLogin(LoginVo login) {
+		
+		return "login";
+	}
+	
+	@PostMapping("/register")
+	public String handleRegisterButton(Model model, StudentVo student) {
+		
+		model.addAttribute("student", new StudentVo());
+		System.out.println(student);
+		return "register";
+	}
+
+}

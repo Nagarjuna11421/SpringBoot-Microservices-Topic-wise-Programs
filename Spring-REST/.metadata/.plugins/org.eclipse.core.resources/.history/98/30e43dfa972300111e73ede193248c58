@@ -1,0 +1,3 @@
+spring.application.name=05-spring-boot-rest-irctc
+
+spring.mvc.pathmatch.matching-strategy=ant-path-matcher

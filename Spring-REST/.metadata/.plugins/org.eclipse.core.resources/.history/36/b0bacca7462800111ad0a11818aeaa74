@@ -1,0 +1,5 @@
+package com.spring.rest.exception.handler;
+
+public class AppExceptionHandler {
+
+}

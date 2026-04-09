@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>student-data</title>
+    <style>
+        label, input, select{
+            margin: 3px;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+      .student {
+        border: 1px solid grey;
+        width: 300px;
+        margin: 160px auto;
+         padding-top: 5px;
+        padding-left:  20px;
+        padding-right:  20px;
+        padding-bottom: 20px;
+        border-radius: 8px;
+        background-color: cadetblue;
+      }
+      h2{
+        text-align: center;
+        background-color: brown;
+        color: whitesmoke;
+        padding-top: 0px;
+      }
+      #reset{
+        border: 1px solid gainsboro;
+        width: 60px;
+        height: 20px;
+        border-radius: 5px;
+        margin-top: 9px;
+        margin-left: 40px;
+      }
+      #submit{
+        border: 1px solid gainsboro;
+        width: 60px;
+        height: 20px;
+        border-radius: 5px;
+        margin-right: 80px;
+        margin-top: 9px;
+      }
+      #reset:hover{
+        background-color: rgb(151, 170, 186);
+        color: white;
+        width: 80px;
+        height: 25px;
+        border-radius: 5px;
+        margin-top: 9px;
+        margin-left: 20px;
+       font-size: large;
+      }
+      #submit:hover{
+        color: white;
+        background-color: rgb(51, 51, 236);
+        border: 1px solid gainsboro;
+        width: 80px;
+        height: 25px;
+        border-radius: 5px;
+        margin-right: 80px;
+        margin-top: 9px;
+         font-size: large;
+      }
+
+      select>option{
+        background-color: burlywood;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="student">
+      <form action="#" th:action="@{/register}" method="post" th:object="${studentEntity}">
+        <h2>Fill The Student Details</h2>
+        <table>
+          <tr>
+            <td><label for="">Student No:</label></td>
+            <td>
+              <input type="number" th:field="*{sno}" placeholder="Enter Student Id" minlength="1" maxlength="10" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Student Name:</label></td>
+            <td><input type="text" th:field="*{studentName}" placeholder="Enter Student Name"  maxlength="25"  required /></td>
+          </tr>
+          <tr>
+            <td><label for="">Gender:</label></td>
+            <td>
+              <select name="" id="" th:field="*{gender}"  required>
+                <option value="">-select-</option>
+                <option value="Male">Male</option>
+                <option value="Female">Fename</option>
+                <option value="Other">Other</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="">Percentage:</label></td>
+            <td><input type="number"
+				th:field="*{percentage}"
+						 title="Enter Valid Percentage [0 to 99 only]" 
+						 placeholder="Enter Valid Percentage" 
+						 min="1"
+						 max="100" 
+						 required  
+				
+				 
+				/></td>
+          </tr>
+          <tr align="right">
+            <td><input type="reset" value="Reset" id="reset"></td>
+            <td><input type="submit" name="Submit" id="submit"></td>
+          </tr>
+        </table>
+      </form>
+    </div>
+  </body>
+</html>

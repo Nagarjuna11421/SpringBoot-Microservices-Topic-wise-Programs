@@ -1,0 +1,64 @@
+package com.spring.rest.irctc.restcontroller;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.spring.rest.irctc.model.Passanger;
+import com.spring.rest.irctc.model.Ticket;
+
+@RestController
+public class ETrainTicketRestController {
+	
+	private Map<Integer, Ticket> ticketMap = new HashMap<>();
+	
+	
+	@PostMapping(value = "/book-ticket",
+				 consumes = {"application/xml","application/json"},
+				 produces = {"application/json","application/xml"}
+			)
+	public Ticket bookTicket(@RequestBody Passanger passanger) {
+		
+		Ticket ticket = new Ticket();
+		ticket.setTicketNo(12345678);
+		ticket.setFrom(passanger.getFrom());
+		ticket.setTo(passanger.getTo());
+		ticket.setStatus("CONFIRMED");
+		ticket.setTicketPrice("1500.00 INR");
+		ticket.setDoj(passanger.getDateOfJourney());
+		
+		System.out.println(ticket);
+		
+		Integer ticketNo = ticket.getTicketNo();
+		ticketMap.put(ticketNo, ticket);
+		
+		return ticket;
+	}
+	
+	
+	
+	@GetMapping(value = "/get-ticket/{tno}",
+				produces = {"application/xml","application/json"}
+			)
+	
+	public Ticket getBookedTicket(@PathVariable(name = "tno") Integer ticketNo) {
+		
+		if(ticketMap.containsKey(ticketNo)){
+			
+			Ticket ticket = ticketMap.get(ticketNo);
+			
+			return ticket;
+			
+		}
+		
+		//throw new RuntimeException("Invalid Ticket Number. Please check ticket Numbetr and try again.");
+		
+	}
+
+}

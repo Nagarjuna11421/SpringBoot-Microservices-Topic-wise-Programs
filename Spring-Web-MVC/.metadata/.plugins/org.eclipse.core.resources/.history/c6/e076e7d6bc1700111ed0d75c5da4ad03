@@ -1,0 +1,5 @@
+spring.application.name=01-spring-web-mvc-student
+
+server.port=8081
+
+

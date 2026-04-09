@@ -1,0 +1,95 @@
+package com.spring.rest.irctc.restcontroller;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Random;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.spring.rest.irctc.model.Passanger;
+import com.spring.rest.irctc.model.Ticket;
+
+@RestController
+public class ETrainTicketRestController {
+	
+	private Map<Integer, Ticket> ticketMap = new HashMap<>();
+	
+	
+	@PostMapping(value = "/book-ticket",
+				 consumes = {"application/xml","application/json"},
+				 produces = {"application/json","application/xml"}
+			)
+	public Ticket bookTicket(@RequestBody Passanger passanger) {
+		
+		// logict random num generator
+		
+		Integer randomNo = new Random().nextInt(100000,999999);
+		
+		/*
+		 * String format = String.format("%04d", randomNo);
+		 * 
+		 * Integer ticketNo = Integer.parseInt(format);
+		 */
+		
+		Ticket ticket = new Ticket();
+		ticket.setTicketNo(randomNo);
+		ticket.setFrom(passanger.getFrom());
+		ticket.setTo(passanger.getTo());
+		ticket.setStatus("CONFIRMED");
+		ticket.setTicketPrice("1500.00 INR");
+		ticket.setDoj(passanger.getDateOfJourney());
+		
+		System.out.println(ticket);
+		
+		Integer ticketNoResp = ticket.getTicketNo();
+		ticketMap.put(ticketNoResp, ticket);
+		
+		return ticket;
+	}
+	
+	
+	
+	@GetMapping(value = "/get-ticket/",
+				produces = {"application/xml","application/json"}
+			)
+	
+	public Ticket getBookedTicket(@RequestParam Integer ticketNo) {
+		
+		if(ticketMap.containsKey(ticketNo)){
+			
+			Ticket ticket = ticketMap.get(ticketNo);
+			
+			return ticket;
+			
+		}
+		
+		throw new RuntimeException("Invalid Ticket Number. Please check ticket Numbetr and try again.");
+		
+//		return null;
+	}
+	
+	@GetMapping(value = "/get-ticket/{tno}",
+			produces = {"application/xml","application/json"}
+		)
+
+public Ticket getTicket(@PathVariable(name="tno") Integer ticketNo) {
+	
+	if(ticketMap.containsKey(ticketNo)){
+		
+		Ticket ticket = ticketMap.get(ticketNo);
+		
+		return ticket;
+		
+	}
+	
+	throw new RuntimeException("Invalid Ticket Number. Please check ticket Numbetr and try again.");
+	
+//	return null;
+}
+
+}

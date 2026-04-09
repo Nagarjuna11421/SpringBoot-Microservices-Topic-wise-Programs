@@ -1,0 +1,5 @@
+package com.nagaitech.schedule.management.entity;
+
+public class StudentEntity {
+
+}

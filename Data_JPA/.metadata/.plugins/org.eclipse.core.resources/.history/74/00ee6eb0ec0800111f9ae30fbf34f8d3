@@ -1,0 +1,5 @@
+package com.data.jpa.mapping.repo;
+
+public interface VoterRepo {
+
+}

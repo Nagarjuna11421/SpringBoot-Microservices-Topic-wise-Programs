@@ -1,0 +1,12 @@
+
+
+server.port=9091
+
+spring.datasource.url= jdbc:h2:mem:abcd
+
+spring.datasource.username= nag
+
+spring.datasource.password=nag
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql= true

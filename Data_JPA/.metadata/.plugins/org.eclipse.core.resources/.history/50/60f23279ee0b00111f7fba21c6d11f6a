@@ -1,0 +1,5 @@
+package com.jpa.spring.profiles.entity;
+
+public class Coach {
+
+}

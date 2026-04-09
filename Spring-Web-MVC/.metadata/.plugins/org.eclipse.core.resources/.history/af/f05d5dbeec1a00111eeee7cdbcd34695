@@ -1,0 +1,42 @@
+package com.spring.web.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+import org.springframework.web.servlet.ModelAndView;
+
+@Controller
+public class DemoController {
+	
+	@GetMapping("/demo-1")
+	@ResponseBody
+	public String getWelcome() {
+		int a=0/0;
+		return "Welcome to Exception Demo Session-1";
+	}
+
+	@GetMapping("/demo-2")
+	@ResponseBody
+	public String getWelcomeMsg() {
+		
+		return "Welcome to Exception Demo Session-2";
+	}
+	
+	@GetMapping("/demo-3")
+	@ResponseBody
+	public String getGreetMsg() {
+		
+		return "Welcome to Exception Demo Session-3";
+	}
+	
+	@GetMapping("/demo-4")
+	
+	public String getGreetMsg2() {
+		
+		return "Welcome to Exception Demo Session-4";
+	}
+	
+	
+	 
+}

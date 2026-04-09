@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: 06-cloud-config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Nagarjuna11421/configuration_properties.git
+          clone-on-start: true
+server:
+  port: 6060

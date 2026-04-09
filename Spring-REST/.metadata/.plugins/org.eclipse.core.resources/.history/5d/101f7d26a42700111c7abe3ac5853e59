@@ -1,0 +1,25 @@
+package com.spring.rest.client.restcontroller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
+
+import com.spring.rest.client.model.Order;
+import com.spring.rest.client.server.OrderServiceWithWebClient;
+
+public class OrderRestControllerUsingWebClient {
+	
+	// Third party API integration using WebClient
+	
+	@Autowired
+	private OrderServiceWithWebClient orderService;
+	
+	public ResponseEntity<Order> saveOrder(@RequestBody Order order){
+		Order orderResp = orderService.saveOrder(order);
+		
+		return new ResponseEntity<Order>(orderResp, HttpStatus.CREATED);
+	}
+
+}

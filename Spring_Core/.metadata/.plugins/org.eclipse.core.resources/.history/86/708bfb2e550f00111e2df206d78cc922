@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+	<!--- PetrolEngine class bean definition -->
+    <bean id="petrolEngine" class="com.spring.core.beans.PetrolEngine" />
+    
+    <!-- DeiselEngine class bean defition-->
+    <bean id="deiselEngine" class="com.spring.core.beans.DeiselEngine"/>
+
+</beans>

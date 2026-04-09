@@ -1,0 +1,19 @@
+package com.spring.web.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.spring.web.binding.Student;
+
+@Controller
+public class StudentController {
+	
+	@GetMapping("/")
+	public String loadForm(Student student, Model model) {
+		
+		model.addAttribute("message", model);
+		return "enrollment";
+	}
+
+}

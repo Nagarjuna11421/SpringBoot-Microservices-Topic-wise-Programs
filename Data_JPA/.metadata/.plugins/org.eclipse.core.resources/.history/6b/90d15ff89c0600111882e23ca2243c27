@@ -1,0 +1,13 @@
+package com.data.jpa.oracle.customgen;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class CustomGeneratorSqldeveloperApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(CustomGeneratorSqldeveloperApplication.class, args);
+	}
+
+}

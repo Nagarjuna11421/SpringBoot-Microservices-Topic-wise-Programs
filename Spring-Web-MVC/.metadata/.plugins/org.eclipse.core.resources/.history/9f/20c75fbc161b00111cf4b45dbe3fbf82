@@ -1,0 +1,22 @@
+package com.nagaitech.schedule.management.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.servlet.ModelAndView;
+
+import com.nagaitech.schedule.management.vo.StudentVo;
+
+@Controller
+public class StudentController {
+	
+	public ModelAndView loadHomePage(StudentVo student) {
+		
+		ModelAndView modelAndView = new ModelAndView();
+		
+		modelAndView.addObject("student", student);
+		
+		modelAndView.setViewName("homepage");
+		return modelAndView;
+		
+	}
+
+}

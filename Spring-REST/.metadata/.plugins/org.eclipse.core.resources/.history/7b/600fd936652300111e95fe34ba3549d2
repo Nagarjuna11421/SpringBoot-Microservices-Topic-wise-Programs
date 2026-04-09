@@ -1,0 +1,15 @@
+package com.spring.rest.irctc.model;
+
+public class Ticket {
+	
+	private Integer ticketNo;
+	
+	private String from;
+	
+	private String to;
+	
+	private String status;
+	
+	private String ticketPrice;
+
+}

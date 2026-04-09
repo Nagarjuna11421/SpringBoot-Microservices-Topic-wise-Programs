@@ -1,0 +1,3 @@
+spring.application.name=06-cloud-config-server
+
+server.port=6060

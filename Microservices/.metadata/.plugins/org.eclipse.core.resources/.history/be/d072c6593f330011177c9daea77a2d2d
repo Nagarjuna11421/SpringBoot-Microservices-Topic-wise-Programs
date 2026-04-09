@@ -1,0 +1,18 @@
+package com.sbms;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Application.class, args);
+	}
+
+	
+	public void subscribeMessage(String order) {
+		System.out.print("##### Message recieved from KAFKA #####");
+		System.out.println(order);
+	}
+}

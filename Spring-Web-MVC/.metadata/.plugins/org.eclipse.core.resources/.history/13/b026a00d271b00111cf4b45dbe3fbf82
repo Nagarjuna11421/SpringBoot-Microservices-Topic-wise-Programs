@@ -1,0 +1,9 @@
+package com.nagaitech.schedule.management;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.nagaitech.schedule.management.entity.StudentEntity;
+
+public interface StudentRepository extends JpaRepository<StudentEntity, Integer>{
+
+}

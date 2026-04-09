@@ -1,0 +1,5 @@
+package com.spring.rest.client.config;
+
+public class AppConfigurer {
+
+}

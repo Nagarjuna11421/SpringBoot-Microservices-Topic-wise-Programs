@@ -1,0 +1,58 @@
+package com.spring.web.controller;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.spring.web.binding.Student;
+import com.spring.web.service.StudentService;
+
+@Controller
+public class StudentController {
+	
+	@Autowired
+	private StudentService studentService;
+	
+	@GetMapping("/")
+	public String loadForm(Model model) {
+		
+		loadFormData(model);
+		
+		return "enroll";
+	}
+	
+	public String enrollStudent(Student student, Model model) {
+		loadFormData(model);
+		studentService.enroleStudent(student);
+		
+		return "enroll";
+	}
+	
+	
+	
+
+	private void loadFormData(Model model) {
+		List<String> courseList = new ArrayList<>();
+		courseList.add("JAVA");
+		courseList.add("PYTHON");
+		courseList.add(".NET");
+		courseList.add("AWS");
+		courseList.add("LINUX");
+		
+		List<String> timings  = new ArrayList<>();
+		timings.add("Morning");
+		timings.add("Afternoon");
+		timings.add("Evening");
+		
+		Student student = new Student();
+		
+		model.addAttribute("courses",courseList);
+		model.addAttribute("timings",timings);
+		model.addAttribute("message", student);
+	}
+
+}

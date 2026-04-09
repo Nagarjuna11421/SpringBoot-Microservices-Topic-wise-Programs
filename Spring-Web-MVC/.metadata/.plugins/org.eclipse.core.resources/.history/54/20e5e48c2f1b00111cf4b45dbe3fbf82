@@ -1,0 +1,74 @@
+<body>
+
+  <div id="form-container">
+
+    <!-- Message above the form -->
+    <div>
+      <h2 th:text="${message}" 
+          style="color: green; width:100%; background:#e6fffa; 
+          border:1px solid #38a169; padding:10px; margin-bottom:15px; 
+          border-radius:5px; text-align:center;">
+      </h2>
+    </div>
+
+    <h2>Registration Details</h2>
+
+    <!-- Registration Form -->
+    <form th:action="@{/submit-form}" th:object="${student}" method="post">
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" th:field="*{studentName}" placeholder="John Doe"
+               th:errorclass="is-invalid" required />
+        <div class="error-msg"
+             th:if="${#fields.hasErrors('studentName')}"
+             th:errors="*{studentName}">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" th:field="*{email}" placeholder="john@example.com"
+               th:errorclass="is-invalid" required />
+        <div class="error-msg"
+             th:if="${#fields.hasErrors('email')}"
+             th:errors="*{email}">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" th:field="*{pazzword}" placeholder="••••••••"
+               th:errorclass="is-invalid" required />
+      </div>
+
+      <div class="form-group">
+        <label>Mobile Number</label>
+        <input type="number" th:field="*{mobile}" placeholder="9876543210" required />
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" th:field="*{gender}" value="Male" required/> Male</label>
+          <label><input type="radio" th:field="*{gender}" value="Female" required/> Female</label>
+        </div>
+      </div>
+
+      <div class="btn-container">
+        <button type="submit" class="btn-register">Register Now</button>
+        <button type="reset" class="btn-clear"
+                onclick="return confirm('Reset form?');">
+          Clear
+        </button>
+      </div>
+
+    </form>
+
+    <a th:href="@{/login}" class="view-link">
+      Already have an account? Login
+    </a>
+
+  </div>
+
+</body>

@@ -1,0 +1,22 @@
+package com.spring.rest.exception.handler;
+
+import java.time.LocalDateTime;
+
+import org.springframework.http.ResponseEntity;
+
+import com.spring.rest.exception.TicketExceptionInfo;
+
+public class AppExceptionHandler {
+	
+	public ResponseEntity<TicketExceptionInfo> handleTicketException(TicketException ticketException){
+		
+		TicketExceptionInfo exceptionInfo = new TicketExceptionInfo();
+		exceptionInfo.setExceptionCode("TktErrOR00xX");
+		exceptionInfo.setExceptionName(ticketException.getMessage());
+		exceptionInfo.setExceptionOccured(LocalDateTime.now());
+		
+		
+		return null;
+	}
+
+}

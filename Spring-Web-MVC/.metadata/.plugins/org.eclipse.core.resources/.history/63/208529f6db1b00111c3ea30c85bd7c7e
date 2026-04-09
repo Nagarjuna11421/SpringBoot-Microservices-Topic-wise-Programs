@@ -1,0 +1,10 @@
+spring.application.name=06-simple-mail-sender
+
+server.port=8086
+
+spring.mail.host=smtp.gmail.com
+spring.mail.port=578
+spring.mail.username=naga.arjuna0809@gmail.com
+spring.mail.password=mhrj xxmu dfvn myqv
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true

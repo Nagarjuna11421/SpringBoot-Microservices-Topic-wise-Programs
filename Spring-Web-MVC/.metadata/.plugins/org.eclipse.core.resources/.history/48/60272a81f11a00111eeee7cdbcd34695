@@ -1,0 +1,41 @@
+package com.spring.web.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+import org.springframework.web.bind.annotation.RestController;
+
+
+@Controller
+@ResponseBody
+//@RestController
+public class SimpleController {
+	
+	
+	@GetMapping("/welcome")
+	public String getWelcome() {
+		int a=0/0;
+		return "Welcome to Exception Demo Session-1";
+	}
+
+	@GetMapping("/welcome-2")
+	public String getWelcomeMsg() {
+		
+		return "Welcome to Exception Demo Session-2";
+	}
+	
+	@GetMapping("/greet")
+	public String getGreetMsg() {
+		String name=null;
+		name.toCharArray();
+		return "Hi Nagarjuna, this is my first wish/greet.";
+	}
+	
+	@GetMapping("/greet-2")
+	public String getGreetMsg2() {
+		
+		return "Hi Nagarjuna, this is my 2nd wish in this day.";
+	}
+	
+
+}

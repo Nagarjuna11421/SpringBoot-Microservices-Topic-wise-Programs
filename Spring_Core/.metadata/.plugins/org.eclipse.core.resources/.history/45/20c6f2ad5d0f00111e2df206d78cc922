@@ -1,0 +1,21 @@
+package com.spring.core.beans;
+
+import org.springframework.beans.factory.BeanFactory;
+import org.springframework.beans.factory.ListableBeanFactory;
+import org.springframework.beans.factory.support.BeanDefinitionReader;
+import org.springframework.beans.factory.support.BeanDefinitionRegistry;
+import org.springframework.beans.factory.support.DefaultListableBeanFactory;
+import org.springframework.beans.factory.xml.XmlBeanDefinitionReader;
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.core.io.Resource;
+
+public class Test {
+
+	public static void main(String[] args) {
+
+		Resource resource = new ClassPathResource("bean.xml");
+		DefaultListableBeanFactory factory = new DefaultListableBeanFactory();
+		BeanDefinitionReader reader = new XmlBeanDefinitionReader(factory);
+	}
+
+}

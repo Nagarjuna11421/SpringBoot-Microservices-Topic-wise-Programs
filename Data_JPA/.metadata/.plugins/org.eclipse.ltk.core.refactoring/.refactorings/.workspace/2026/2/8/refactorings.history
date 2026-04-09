@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;h2-database&apos;" deleteContents="true" description="Delete resource &apos;h2-database&apos;" element1="/h2-database" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1771252641725"/>&#x0A;<refactoring comment="Rename resource &apos;h2-database&apos; to &apos;h2-db&apos;" description="Rename resource &apos;h2-database&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/h2-database" name="h2-db" stamp="1771253437286" updateReferences="true"/>
+</session>

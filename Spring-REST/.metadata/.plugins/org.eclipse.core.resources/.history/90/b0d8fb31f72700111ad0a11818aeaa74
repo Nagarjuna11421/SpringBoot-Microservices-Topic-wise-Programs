@@ -1,0 +1,39 @@
+package com.spring.rest.client.server;
+
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.MediaType;
+import org.springframework.stereotype.Service;
+import org.springframework.web.reactive.function.client.WebClient;
+
+import com.spring.rest.client.model.Order;
+
+@Service
+public class OrderServiceWithWebClient {
+	
+	// read values from .properties
+	
+	@Value("${provider.endpoint.post.order}")
+	private String PROVIDER_ORDER_POST_URL;
+	
+	// third party api integration using webclient
+	
+	public Order saveOrder(Order order) throws Exception{
+		
+		WebClient webClient = WebClient.create();
+		
+		
+		Order orderResp = webClient.post()
+				 .uri(PROVIDER_ORDER_POST_URL)
+				 .accept(MediaType.APPLICATION_JSON)
+				 .retrieve()
+				 .bodyToMono(Order.class)
+				 .block();
+		
+		if(orderResp!=null) {
+			return orderResp;
+		}
+		return null;
+	}
+
+}

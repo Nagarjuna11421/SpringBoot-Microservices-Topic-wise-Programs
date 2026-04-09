@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: 05-API-GATEWAY
+  cloud:
+    gateway:
+      routes:
+      - id: welcome-api
+        uri: lb://03-Welcome-Api

@@ -1,0 +1,17 @@
+package com.spring.data.rest.model.entity;
+
+import org.springframework.boot.persistence.autoconfigure.EntityScan;
+
+import jakarta.persistence.Entity;
+import lombok.Data;
+
+@Data
+@Entity
+public class BookEntity {
+	@Id
+	private Integer bookId;
+	private String BookName;
+	private Double price;
+
+
+}

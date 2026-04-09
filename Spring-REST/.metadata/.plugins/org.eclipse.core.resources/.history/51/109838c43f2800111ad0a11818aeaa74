@@ -1,0 +1,16 @@
+package com.spring.rest.service;
+
+import org.springframework.stereotype.Service;
+
+import com.spring.rest.model.Passanger;
+import com.spring.rest.model.Ticket;
+
+@Service
+public class TicketService {
+	
+	public Ticket bookTicket(Passanger passanger) {
+		
+		return null;
+	}
+
+}

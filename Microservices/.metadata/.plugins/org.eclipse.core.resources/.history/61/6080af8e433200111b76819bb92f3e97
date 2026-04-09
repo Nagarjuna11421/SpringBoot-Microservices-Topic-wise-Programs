@@ -1,0 +1,6 @@
+spring.application.name=08-redis-cache-app
+
+spring.data.redis.url=https://redis-11230.c98.us-east-1-4.ec2.cloud.redislabs.com
+spring.data.redis.username=default
+spring.data.redis.password=3Asl5CZ2ghbLYRVt5eV1hfk3ZLAc29ZX
+spring.data.redis.port=11230

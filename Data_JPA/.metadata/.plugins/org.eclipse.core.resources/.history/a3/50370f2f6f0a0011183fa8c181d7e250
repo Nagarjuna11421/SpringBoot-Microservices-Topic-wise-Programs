@@ -1,0 +1,5 @@
+package com.data.jpa.mapping.entity;
+
+public class Students {
+
+}

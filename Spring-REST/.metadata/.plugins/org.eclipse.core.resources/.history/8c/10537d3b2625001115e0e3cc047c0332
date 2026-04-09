@@ -1,0 +1,46 @@
+package com.rest.client.service;
+
+import java.net.URL;
+
+import org.jspecify.annotations.Nullable;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.HttpStatusCode;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import com.rest.client.vo.Passanger;
+import com.rest.client.vo.Ticket;
+
+@Service
+public class ClientService  {
+
+    private final RestTemplate restTemplate;
+	
+	  private  final String PROVIDER_TICKET_BOOKING_URL ="http://localhost/8080/book-ticket";
+
+    ClientService(RestTemplate restTemplate) {
+        this.restTemplate = restTemplate;
+    }
+//	URL url2 = new URL(url, PROVIDER_TICKET_BOOKING_URL);
+	  
+	  
+	public ResponseEntity<Ticket> bookTrainTicket(Passanger passanger) {
+		
+		RestTemplate restTemplate = new RestTemplate();
+		//restTemplate.exchange(new URL(PROVIDER_TICKET_BOOKING_URL), HttpMethod.POST,  passanger, Ticket.class);
+		
+		ResponseEntity<Ticket> ticketResp = restTemplate.postForEntity(PROVIDER_TICKET_BOOKING_URL, passanger, Ticket.class);
+		
+		Ticket ticket = ticketResp.getBody();
+		//boolean is2xxSuccessful = statusCode.is2xxSuccessful();
+		if(ticket!=null) {
+			System.out.println(ticketResp);
+			return ticketResp;
+		}
+		
+		throw new RuntimeException("Couldn't process now, Please try again later");
+		
+	}
+
+}

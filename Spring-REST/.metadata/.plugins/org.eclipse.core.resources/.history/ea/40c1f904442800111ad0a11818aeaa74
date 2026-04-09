@@ -1,0 +1,32 @@
+package com.spring.rest.model.restcontroller;
+
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.spring.rest.model.Passanger;
+import com.spring.rest.model.Ticket;
+import com.spring.rest.service.TicketService;
+
+@RestController
+public class TicketRestController {
+	
+	@Autowired
+	private TicketService service;
+	
+	@PostMapping("/book-ticket")
+	public ResponseEntity<Ticket> bookTicket(@RequestBody Passanger passanger){
+		Ticket ticketResp = service.bookTicket(passanger);
+		
+		if(ticketResp!=null) {
+			return new ResponseEntity<Ticket>(ticketResp,HttpStatus.CREATED);
+		}
+		
+		return null;
+	}
+
+}

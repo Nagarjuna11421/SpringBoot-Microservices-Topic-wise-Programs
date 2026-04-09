@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+	<!--- PetrolEngine class bean definition -->
+    <bean id="petrolEngine" class="com.spring.core.beans.PetrolEngine" />
+    
+    <!-- DeiselEngine class bean defition-->
+    <bean id="deiselEngine" class="com.spring.core.beans.DeiselEngine"/>
+
+
+	<!---Car class bean definition-->
+	<bean id="car" class="com.spring.core.beans.Car">
+	    <!--Creating object for Engine inf, injecting dependency, i.e., setter dependemcy injection--> 
+	    <!-- property name should be same as feild/variable name [both must be matched]-->
+		<!-- in property tag, name key represnets object name in the targer class-->
+		<!-- ref key represents the object for which bean class, for that you check id's values of above beans defintions to identify' -->
+		<property name="eng" ref="petrolEngine"/>
+		<property name="en" ref="deiselEngine" />
+		<constructor-arg name="en" ref="deiselEngine" />
+	</bean>
+</beans>

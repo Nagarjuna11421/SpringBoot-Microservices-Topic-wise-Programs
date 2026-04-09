@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: 04-spring-rest-demo
+server:
+  port: 8081

@@ -1,0 +1,23 @@
+spring:
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        - id: welcome-service
+          uri: lb://03-Welcome-Api
+          predicates:
+            - Path=/welcome
+        
+        - id: greet-service
+          uri: lb://04-Greet-Api
+          predicates:
+            - Path=/greet
+          filters:
+            - StripPrefix=1
+  application:
+    name: 05-API-GATEWAY
+server:
+  port: 7777

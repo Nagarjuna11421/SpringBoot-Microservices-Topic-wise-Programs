@@ -1,0 +1,22 @@
+package com.data.jpa.mapping.entity;
+
+import java.time.LocalDate;
+
+import jakarta.persistence.Entity;
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+@Entity
+public class Order {
+	
+	private Integer orderId;
+	
+	private String orderName;
+	
+	private LocalDate orederedDate;
+	
+	private String orderCcategory;
+
+}

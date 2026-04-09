@@ -1,0 +1,28 @@
+package com.spring.rest.irctc.model;
+
+import java.time.LocalDate;
+
+import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
+
+import jakarta.xml.bind.annotation.XmlRootElement;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@XmlRootElement(name = "Passanger")
+public class Passanger {
+	
+	private String firstName;
+	
+	private String lastName;
+	
+	private String from;
+	
+	private String to;
+	
+	private	LocalDate dateOfJourney;
+
+}

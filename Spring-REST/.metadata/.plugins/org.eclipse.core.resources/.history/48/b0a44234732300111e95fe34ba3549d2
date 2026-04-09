@@ -1,0 +1,22 @@
+package com.spring.rest.irctc.model;
+
+import java.time.LocalDate;
+
+import lombok.Data;
+
+@Data
+public class Ticket {
+	
+	private Integer ticketNo;
+	
+	private String from;
+	
+	private String to;
+	
+	private String status;
+	
+	private String ticketPrice;
+	
+	private LocalDate doj;
+
+}

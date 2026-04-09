@@ -1,0 +1,12 @@
+package com.spring.web.binding;
+
+public class Student {
+	
+	private Integer sno;
+	private String name;
+	private String email;
+	private String gender;
+	private String course;
+	private String[] timings;
+
+}

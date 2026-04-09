@@ -1,0 +1,49 @@
+package com.data.jpa.oracle.customgen.generator;
+
+import java.io.Serializable;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.text.DateFormat;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+
+import org.hibernate.engine.spi.SharedSessionContractImplementor;
+import org.hibernate.id.IdentifierGenerator;
+
+public class OrderIdGenerator implements IdentifierGenerator{
+
+	@Override
+	public Serializable generate(SharedSessionContractImplementor session, Object object) {
+		
+		String idPrefix = "";
+		String idSuffix = "";
+		LocalDate todayDate = LocalDate.now();
+		// create date pattern Obj from yyyy-mm-dd to yyyymmdd
+		DateTimeFormatter dateTimePattern = DateTimeFormatter.ofPattern("YYYYMMDD");
+		
+		// format the LocalDate obj using DateTimeFormatter obj pattern
+		String dateFormat = todayDate.format(dateTimePattern);
+		idPrefix = "#OR"+dateFormat;
+		
+		
+		String idSeqQuery ="select order_id_seq.nextval from dual";
+		try {
+		
+			idSuffix= session.doWork(connection -> {
+				PreparedStatement preparedStatement=connection.prepareStatement(idSeqQuery);
+						ResultSet resultSet = preparedStatement.executeQuery(idSeqQuery);
+						
+						if(resultSet.next()) {
+							Integer id = resultSet.getInt(1);
+							//String seqId = String.valueOf(id);
+							String formattedId = String.format("%04d", id);
+							
+						}
+			});
+		}catch(Exception e) {
+			e.printStackTrace();
+		}
+		return idPrefix+idSuffix;
+	}
+
+}

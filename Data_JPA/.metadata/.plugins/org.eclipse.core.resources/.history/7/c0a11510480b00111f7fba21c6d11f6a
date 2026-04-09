@@ -1,0 +1,13 @@
+spring.application.name=h2-db
+
+server.port= 8181
+
+spring.datasource.url= 
+
+spring.datasource.username=
+
+spring.datasource.password=
+
+spring.h2.console.enabled= true
+
+	

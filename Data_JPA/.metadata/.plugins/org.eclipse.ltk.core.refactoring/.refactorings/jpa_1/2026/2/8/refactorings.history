@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;all&apos; in &apos;com.data.jpa.Jpa1Application.main(...)&apos; to &apos;allResp&apos;&#x0D;&#x0A;- Original project: &apos;jpa_1&apos;&#x0D;&#x0A;- Original element: &apos;com.data.jpa.Jpa1Application.main(String[]).all&apos;&#x0D;&#x0A;- Renamed element: &apos;all&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;all&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.data.jpa{Jpa1Application.java[Jpa1Application~main~\[QString;@all!5832!5873!5846!5848!QList\&lt;QStudent;&gt;;!0!false" name="allResp" references="true" stamp="1771177538167" version="1.0"/>
+</session>

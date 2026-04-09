@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: 07-circuit-breaker
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
+
+  endpoint:
+    health:
+      show-details: always
+  health:
+    circuitbreakers:
+      enabled: true
+
+resilience4j:
+  circuitbreaker:
+    configs:
+      default: 
+        registerHealthIndicator: true
+        slidingWindowSize: 10
+        minimumNumberOfCalls: 5
+        permittedNumberOfCallsInHalfOpenState: 3
+        automaticTransitionFromOpenToHalfOpenEnabled: true
+        waitDurationInOpenState: 10s
+        failureRateThreshold: 50
+    instances:
+      nagarjuna: # CircuitBreaker name
+        baseConfig: default
+
+server:
+  port: 7070
+
+message:
+ order: Order Message
+ data: Data Message
+ content: app conten
+ text: text message
+ person: Nagarjuna The King
+   
+

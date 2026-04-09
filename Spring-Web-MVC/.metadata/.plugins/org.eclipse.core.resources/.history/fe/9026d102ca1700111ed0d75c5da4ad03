@@ -1,0 +1,7 @@
+package com.spring.web.serviece;
+
+
+public interface StudentService {
+	
+	
+}

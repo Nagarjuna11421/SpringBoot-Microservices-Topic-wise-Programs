@@ -1,0 +1,11 @@
+
+
+server.port=9091
+
+spring.datasource.url= jdbc:h2:mem:abcd
+
+spring.datasource.username= nag
+
+spring.datasource.password=nag
+
+spring.h2.console.enabled=true

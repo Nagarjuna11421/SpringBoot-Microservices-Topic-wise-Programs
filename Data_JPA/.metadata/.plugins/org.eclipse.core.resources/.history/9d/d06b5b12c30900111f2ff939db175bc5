@@ -1,0 +1,15 @@
+package com.data.jpa.mapping.entity;
+
+public class PersonEntity{
+	
+	private Integer pNo;
+	
+	private String pName;
+	
+	private Long adhar;
+	
+	private Long mobileNo;
+	
+	private VoterEntity voter;
+	
+}

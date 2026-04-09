@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: 06-1-message-api

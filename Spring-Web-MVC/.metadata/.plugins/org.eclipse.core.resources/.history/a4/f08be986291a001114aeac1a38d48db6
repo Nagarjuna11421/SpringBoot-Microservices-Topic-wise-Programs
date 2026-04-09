@@ -1,0 +1,11 @@
+package com.spring.web.binding;
+
+import lombok.Data;
+
+@Data
+public class Product {
+
+	private Integer pid;
+	private String productName;
+	private Double price;
+}

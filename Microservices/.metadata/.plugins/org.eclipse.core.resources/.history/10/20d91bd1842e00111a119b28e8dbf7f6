@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        - id: welcome-service
+          uri: lb://03-Welcome-Api
+          predicates:
+            - Path=/welcome
+			routes:
+						       - id: order-service
+						         uri: lb://order-service
+						         predicates:
+						           - Path=/orders/**

@@ -1,0 +1,8 @@
+package com.sbms;
+
+public class KafkaConsumerConstants {
+	
+	public static final String HOSt ="localhost:9092";
+	public static final String TOPIC ="nagarjuna_order_topic";
+
+}

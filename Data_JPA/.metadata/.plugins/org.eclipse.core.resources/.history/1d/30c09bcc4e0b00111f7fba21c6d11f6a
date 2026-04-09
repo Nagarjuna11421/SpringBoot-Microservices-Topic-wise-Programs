@@ -1,0 +1,5 @@
+package com.h2db.service;
+
+public interface UserService {
+
+}

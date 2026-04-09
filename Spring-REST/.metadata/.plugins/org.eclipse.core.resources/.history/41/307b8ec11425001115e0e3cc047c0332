@@ -1,0 +1,23 @@
+package com.rest.client.restcontroller;
+
+import java.net.ResponseCache;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.rest.client.vo.Passanger;
+import com.rest.client.vo.Ticket;
+
+@RestController
+@RequestMapping("/v1/arjun-travels")
+public class ClientRestController {
+	
+	@PostMapping("/book-ticket")
+	public ResponseEntity<Ticket> bookTicket(Passanger passanger) {
+		
+		return null;
+	}
+
+}

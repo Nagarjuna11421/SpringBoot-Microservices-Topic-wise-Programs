@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: 07-circuit-breaker
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
+
+  endpoint:
+    health:
+      show-details: always
+  health:
+    circuitbreakers:
+      enabled: true

@@ -1,0 +1,59 @@
+package com.rest.client.service;
+
+import java.net.URL;
+
+import org.jspecify.annotations.Nullable;
+import org.springframework.http.HttpStatusCode;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import com.rest.client.vo.Passanger;
+import com.rest.client.vo.Ticket;
+
+@Service
+public class ClientService  {
+
+    private final RestTemplate restTemplate;
+	
+	  private static final String PROVIDER_TICKET_BOOKING_URL ="http://localhost:8080/book-ticket";
+	  private static final String PROVIDER_TICKET_GETTING_URL ="HTTP://LOCALHOST:8080/GET-TICKET";
+
+    ClientService(RestTemplate restTemplate) {
+        this.restTemplate = restTemplate;
+    }
+//	URL url2 = new URL(url, PROVIDER_TICKET_BOOKING_URL);
+	  
+	  
+	public Ticket bookTrainTicket(Passanger passanger) {
+		
+		RestTemplate restTemplate = new RestTemplate();
+		//restTemplate.exchange(new URL(PROVIDER_TICKET_BOOKING_URL), HttpMethod.POST,  passanger, Ticket.class);
+		
+		ResponseEntity<Ticket> ticketResp = restTemplate.postForEntity(PROVIDER_TICKET_BOOKING_URL, passanger, Ticket.class);
+		
+		Ticket ticket = ticketResp.getBody();
+		//boolean is2xxSuccessful = statusCode.is2xxSuccessful();
+		if(ticket!=null) {
+			System.out.println(ticketResp);
+			return ticket;
+		}
+		
+		throw new RuntimeException("Couldn't process now, Please try again later");
+		
+	}
+	
+	
+	public Ticket getTicektInfo(Integer ticketNum) {
+		
+		ResponseEntity<Ticket> responseEntity = restTemplate.getForEntity(PROVIDER_TICKET_GETTING_URL, Ticket.class, ticketNum);
+		@Nullable
+		Ticket ticket = responseEntity.getBody();
+		HttpStatusCode statusCode = responseEntity.getStatusCode();
+		if(statusCode.is2xxSuccessful()) {
+			return ticket;
+		}
+		throw new RuntimeException("Invalid Ticket number entered, please check and try again");
+	}
+
+}
