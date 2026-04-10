@@ -1,6 +1,0 @@
-spring.application.name=02-spring-web-mvc-student-course-enrollment
-
-server.port=8082
-
-spring.mvc.view.prefix=/student_view_files/
-spring.mvc.view.suffix=.jsp

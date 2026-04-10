@@ -1,7 +1,0 @@
-package com.spring.web.serviece.impl;
-
-import com.spring.web.service.StudentService;
-
-public class StudentServiceImpl implements StudentService {
-
-}

@@ -1498,3 +1498,1876 @@ org.eclipse.core.runtime.CoreException: Launch configuration Application referen
 
 !ENTRY org.eclipse.m2e.logback.appender 2 0 2026-03-25 19:18:35.144
 !MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+!SESSION 2026-04-10 16:39:35.135 -----------------------------------------------
+eclipse.buildId=4.37.0.202511091838
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2026-04-10 16:39:44.809
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2026-04-10 16:39:45.342
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (331) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2026-04-10 16:57:13.567
+!MESSAGE Logback config file: D:\SBMS_Practice\Spring-REST\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-04-10 16:57:14.411
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-04-10 16:57:14.411
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-04-10 16:57:15.111
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-04-10 16:57:15.111
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 16:57:33.409
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 16:57:33.414
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 16:57:33.434
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-04-10 16:57:33.710
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\hp'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:41.818
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.457.0 initialized
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 16:57:42.074
+!MESSAGE [Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:42.076
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:42.123
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:42.521
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:43.152
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:43.153
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 16:57:43.153
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 16:57:43.386
+!MESSAGE [Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:10:01.673
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:10:01.674
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:10:01.675
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:10:01.676
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:02.015
+!MESSAGE [Info]	[agentPrompt] Rendering fresh global context for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:05.161
+!MESSAGE [Info]	[fetchChat] Request 8be9f348-3112-4321-bb16-9361bf344e78 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 3042.732500000042ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:08.038
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:08.184
+!MESSAGE [Info]	[ripgrep] Resolved ripgrep path: C:\Users\hp\.cache\pkg\c06fa41e6fd7797bf5a2792d7d92f863d0053de673f60401971998f6b21b0fc8\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:08.184
+!MESSAGE [Info]	[ripgrep] Using tmpFolder for ripgrep: C:\Users\hp\.cache\pkg\c06fa41e6fd7797bf5a2792d7d92f863d0053de673f60401971998f6b21b0fc8
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:08.381
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:10.069
+!MESSAGE [Info]	[fetchChat] Request 9e8a33b4-38c9-4198-85ae-e8e165c9daaa at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1701.985800000024ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:10.838
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:11.042
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:13.272
+!MESSAGE [Info]	[fetchChat] Request 139280e5-4984-4000-a7f2-f196cbaf4bbd at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2225.0063999999547ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:13.954
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:14.170
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:16.909
+!MESSAGE [Info]	[fetchChat] Request 4e8b64d2-b2fb-47a0-a8fa-44e5a54bc804 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2734.540500000003ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:18.920
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:19.004
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:21.212
+!MESSAGE [Info]	[fetchChat] Request e0f3e177-dca0-414d-abb5-a35f4f529e7a at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2272.4901000000536ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:22.015
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:22.094
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:23.949
+!MESSAGE [Info]	[fetchChat] Request 47987925-23d7-461b-a2c6-3302d974eab9 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1896.0007000000915ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:26.004
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:26.087
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:35.884
+!MESSAGE [Info]	[fetchChat] Request 9607b41d-b671-4668-a4d6-65206ba615ac at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 9792.412699999986ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:52.673
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:11:53.003
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:11:53.004
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:11:53.006
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:11:53.007
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:11:55.439
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:12:00.037
+!MESSAGE [Info]	[fetchChat] Request c557500c-00da-43e2-a6a4-1d18ff2a6a9b at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 5126.599799999967ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:12:01.427
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:12:01.428
+!MESSAGE [Info]	[AutoApproveService] Extracted shell 'cmd.exe' from run_in_terminal tool description.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:12:01.514
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'cd /d D:\SBMS_Practice\Spring-REST\05-spring-boot-rest-irctc && mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test' is split into sub-commands: ["cd /d D:\\SBMS_Practice\\Spring-REST\\05-spring-boot-rest-irctc","mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test"]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:12:01.515
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'cd /d D:\SBMS_Practice\Spring-REST\05-spring-boot-rest-irctc && mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test' has no matching auto approve entries
+
+!ENTRY org.eclipse.ui 4 0 2026-04-10 17:15:58.193
+!MESSAGE Unhandled event loop exception
+!STACK 0
+java.lang.IllegalArgumentException: Widget has the wrong parent
+	at org.eclipse.swt.SWT.error(SWT.java:4927)
+	at org.eclipse.swt.SWT.error(SWT.java:4861)
+	at org.eclipse.swt.SWT.error(SWT.java:4832)
+	at org.eclipse.swt.widgets.Widget.error(Widget.java:507)
+	at org.eclipse.swt.widgets.MenuItem.setMenu(MenuItem.java:988)
+	at org.eclipse.jface.action.ActionContributionItem.lambda$9(ActionContributionItem.java:1260)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4135)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3751)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:185)
+	at org.springframework.boot.ide.branding.SpringToolsApplication.start(SpringToolsApplication.java:22)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:37.172
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:37.172
+!MESSAGE [Info]	[fetchCompletions] Request d33b5c2f-5b3c-4c82-a49e-aa85b8829f2c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 625.497199999867ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:39.934
+!MESSAGE [Info]	[fetchCompletions] Request b2fcd89c-fba1-4494-93de-4cbc47436cb0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 311.3083999999799ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:39.975
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:40.307
+!MESSAGE [Info]	[fetchCompletions] Request 9c006598-70d4-4483-82d9-2871938879fe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 249.378200000152ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:40.388
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:40.913
+!MESSAGE [Info]	[fetchCompletions] Request 301f8163-3bca-4bef-99bc-6d23428b3d16 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 269.1692000001203ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:41.012
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:41.408
+!MESSAGE [Info]	[fetchCompletions] Request f6779eaa-bb7d-485c-aed6-5e38e5a017cd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 302.38400000007823ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:41.414
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:48.200
+!MESSAGE [Info]	[fetchCompletions] Request f7e3af51-4619-4e77-8ce5-4a63db8ab0c2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 248.05149999982677ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:21:48.201
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:09.741
+!MESSAGE [Info]	[fetchCompletions] Request 5909cf60-a048-4770-9016-07660827a082 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 290.77799999993294ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:09.826
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:10.142
+!MESSAGE [Info]	[fetchCompletions] Request 676e8767-0582-4736-accd-840e3a89ae73 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 290.50109999999404ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:10.144
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:10.734
+!MESSAGE [Info]	[fetchCompletions] Request 25548ddb-e2a6-40b1-93a7-0988423d318c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 284.82050000014715ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:10.814
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:11.090
+!MESSAGE [Info]	[fetchCompletions] Request 3b18b30d-9792-477f-be28-e4999176e904 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 251.5863000000827ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:11.205
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:12.792
+!MESSAGE [Info]	[fetchCompletions] Request 2c18a9fb-3615-41a5-ad15-ef4e561a8dbf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 270.0708000001032ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:12.793
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.194
+!MESSAGE [Info]	[fetchCompletions] Request 839f1c2d-4b78-4d5d-bc59-d946e546fe45 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 258.84840000001714ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.266
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.532
+!MESSAGE [Info]	[fetchCompletions] Request f550efb0-d69a-4cc3-a146-3de34e0b3706 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 243.17900000000373ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.614
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.893
+!MESSAGE [Info]	[fetchCompletions] Request 6ed541a3-3542-4d75-9975-157ddb368865 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.81300000008196ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:13.894
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:15.725
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:17.296
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:18.389
+!MESSAGE [Info]	[fetchCompletions] Request 25211658-ccb4-43cc-a62f-e927048ce592 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 269.55850000004284ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:22:18.451
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:22:23.655
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:22:23.656
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:22:23.657
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:22:23.658
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.jface 2 0 2026-04-10 17:22:37.612
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-04-10 17:22:37.612
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:42:10.581
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:42:10.582
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:42:10.583
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:42:10.584
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:01.107
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:01.435
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:04.299
+!MESSAGE [Info]	[fetchChat] Request 05c748dd-bc75-4445-84c2-b797dae97712 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2870.997199999634ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:05.204
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:05.331
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:08.297
+!MESSAGE [Info]	[fetchChat] Request d4a59565-d74e-4f56-bcec-fdac0f7e8341 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2981.6762000001036ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:14.027
+!MESSAGE [Info]	[AutoApproveService] Extracted shell 'cmd.exe' from run_in_terminal tool description.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:14.028
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'cd /d D:\SBMS_Practice\Spring-REST\05-spring-boot-rest-irctc && mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test' has no matching auto approve entries
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:14.028
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'cd /d D:\SBMS_Practice\Spring-REST\05-spring-boot-rest-irctc && mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test' is split into sub-commands: ["cd /d D:\\SBMS_Practice\\Spring-REST\\05-spring-boot-rest-irctc","mvnw.cmd -q -DskipTests=false -Dtest=OrderRestControllerTest test"]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:14.029
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:55.636
+!MESSAGE [Info]	[agenticTurnProcessor] Cancellation requested for turn e75e89b8-135c-4556-9c99-6ea452e3d33c
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-04-10 17:43:55.647
+!MESSAGE [Error]	[chat] Work done token for conversation 4fce4909-b493-4c0b-9b69-03c13b0b89d1 is already cancelled, last updated at 1775823235632
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-04-10 17:43:55.648
+!MESSAGE [Error]	[chat] Work done token for conversation 4fce4909-b493-4c0b-9b69-03c13b0b89d1 is already cancelled, last updated at 1775823235632
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:55.648
+!MESSAGE [Info]	[agenticTurnProcessor] Turn e75e89b8-135c-4556-9c99-6ea452e3d33c was cancelled Canceled: Canceled
+    at t.abortIfCanceled (C:\snapshot\copilot-intellij\lib\src\toolCall\toolCallingLoop.ts:1200:19)
+    at t.run (C:\snapshot\copilot-intellij\lib\src\toolCall\toolCallingLoop.ts:209:22)
+    at bye.processWithModelAndToolCall (C:\snapshot\copilot-intellij\lib\src\conversation\editAgent\agenticTurnProcessor.ts:214:13)
+    at bye.process (C:\snapshot\copilot-intellij\lib\src\conversation\editAgent\agenticTurnProcessor.ts:77:13)
+    at handleConversationCreateChecked (C:\snapshot\copilot-intellij\agent\src\methods\conversation\conversationCreate.ts:160:5)
+    at Er.messageHandler (C:\snapshot\copilot-intellij\agent\src\service.ts:372:45)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-04-10 17:43:55.649
+!MESSAGE [Error]	[chat] Work done token for conversation 4fce4909-b493-4c0b-9b69-03c13b0b89d1 is already cancelled, last updated at 1775823235632
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:43:55.649
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 78878 prompt, 2452 completion, 57984 cached (cache rate: 73.5%)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:44:44.357
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:44:44.357
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:44:44.358
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:44:44.358
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:44:48.186
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/871f3820-a462-4bb1-bc80-9f784eb7795a
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:44:55.409
+!MESSAGE [Info]	[fetchChat] Request 51986d37-3f5b-4719-9d5b-04464a3a1ac7 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 7214.568200000096ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:00.321
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:00.496
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/871f3820-a462-4bb1-bc80-9f784eb7795a
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:08.915
+!MESSAGE [Info]	[fetchChat] Request 80132369-fb10-47a3-8b07-d8186d80a9af at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 8429.84660000028ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:12.969
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:13.076
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/871f3820-a462-4bb1-bc80-9f784eb7795a
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:14.601
+!MESSAGE [Info]	[fetchChat] Request 02c8427a-ab89-4045-bc54-edb1a2a9d4f4 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1532.0114000001922ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:16.826
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:16.932
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/871f3820-a462-4bb1-bc80-9f784eb7795a
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:29.444
+!MESSAGE [Info]	[fetchChat] Request d29330c3-12fb-40ea-988f-8c3965412e26 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 12526.520899999887ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:54.312
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:45:54.695
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:45:54.698
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:45:54.698
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:45:54.700
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:45:55.748
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/871f3820-a462-4bb1-bc80-9f784eb7795a
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:46:06.866
+!MESSAGE [Info]	[fetchChat] Request e94dc47c-c273-41bc-8429-fe444500f6a0 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 11487.772699999623ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:47:14.086
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 59775 prompt, 2885 completion, 46848 cached (cache rate: 78.4%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:47:14.312
+!MESSAGE [Info]	[fetchChat] Request 3884c3b9-32c2-433d-b2d1-0f23f33031cb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1142.6735000000335ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:47:14.463
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:35.545
+!MESSAGE [Info]	[fetchCompletions] Request a6d2af86-776c-49c1-bff3-7b7682756c7f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 668.0747000002302ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:35.546
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:35.984
+!MESSAGE [Info]	[fetchCompletions] Request 2fe72546-832d-4d35-b902-a285abf260c5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 381.5535999997519ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:36.185
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:36.548
+!MESSAGE [Info]	[fetchCompletions] Request 72d1cc1c-c3e3-478a-9577-f8dc29f99784 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 324.33110000006855ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:36.553
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:39.114
+!MESSAGE [Info]	[fetchCompletions] Request 5b681f8e-017c-472e-9fb3-8c89cf4a65a5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 293.0997999999672ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:39.188
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:39.650
+!MESSAGE [Info]	[fetchCompletions] Request 8cd1dad7-352d-4320-a271-a17605520584 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 287.28080000029877ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:39.742
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:40.056
+!MESSAGE [Info]	[fetchCompletions] Request c01bf1e7-f6d7-4dbb-a3f2-7c7074dce700 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 270.3106999997981ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:40.061
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:40.923
+!MESSAGE [Info]	[fetchCompletions] Request a5901a25-7cff-479d-8f02-cbd4d33193bb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 344.8363999999128ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:40.924
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:41.984
+!MESSAGE [Info]	[fetchCompletions] Request 144474d3-c486-4c8b-8cf8-5642a6135bc4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 279.1626999997534ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:41.984
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:43.807
+!MESSAGE [Info]	[fetchCompletions] Request c2ae15d1-6c06-4b0b-ac82-cb211b4c538a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 300.57769999979064ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:43.809
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:44.685
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 17:57:45.988
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:00.920
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:00.921
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:00.922
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:00.923
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:19.814
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:19.815
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:19.816
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 17:58:19.817
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:02:55.053
+!MESSAGE [Info] Language ID not found for extension: xml
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:02:56.156
+!MESSAGE [Info]	[default] Context provider relatedFilesShim exceeded time budget of 150ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:02:56.675
+!MESSAGE [Info]	[fetchCompletions] Request 78ed9878-22cd-47c3-bc3f-4d0145aae31a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 515.2999999998137ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:02:56.735
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:02:56.992
+!MESSAGE [Info]	[fetchCompletions] Request b8b9c66f-62cf-4d25-90cb-1aa24f75be89 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.4081999999471ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:02:57.066
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:03:00.745
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:03:00.745
+!MESSAGE [Info]	[fetchCompletions] Request 49735efc-9836-4596-8b89-d449342efb01 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 327.5753000001423ms
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 18:03:03.378
+!MESSAGE Could not get hover region due to timeout after 1000 milliseconds
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:07.571
+!MESSAGE [Info]	[fetchCompletions] Request c5946232-c277-4f3b-9b0f-d4840efabd9f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 251.89839999983087ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:07.643
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:07.959
+!MESSAGE [Info]	[fetchCompletions] Request 06e4530f-663a-46af-9e2f-d84be0f2a95b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 260.11670000012964ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:08.034
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:16.380
+!MESSAGE [Info]	[fetchCompletions] Request fa6a0ee9-65ef-4aaa-8203-866b7d657987 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.80560000007972ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:16.381
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:45.422
+!MESSAGE [Info]	[fetchCompletions] Request 5506a3ac-11c3-460c-93e9-33faf41cad1a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.7795000001788ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:45.485
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:49.389
+!MESSAGE [Info]	[fetchCompletions] Request 66685259-bbda-4f39-ac33-ccbad23dbdfb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 503.0821999995969ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:49.451
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:52.432
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:52.433
+!MESSAGE [Info]	[fetchCompletions] Request 6c4ba29d-5f4d-47cc-b5f2-26ad91ddc99e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 231.55560000007972ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:57.490
+!MESSAGE [Info]	[fetchCompletions] Request 18c8d459-d565-4744-beb9-d97001d228bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 237.72270000027493ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:04:57.490
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:04:59.455
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:04:59.456
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:04:59.457
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:04:59.458
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:01.782
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:01.783
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:01.784
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:01.785
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:02.432
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:02.433
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:02.435
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:02.436
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:04.958
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:04.958
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:04.958
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:04.958
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:33.513
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:33.514
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:33.514
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:33.515
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:34.106
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:34.109
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:34.110
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:05:34.111
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:06:55.263
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:06:55.263
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:06:55.264
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:06:55.265
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:23.434
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:23.933
+!MESSAGE [Info]	[fetchCompletions] Request 8292fe10-69ff-4b7b-9293-006c1ad1cae3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 496.37650000024587ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:24.001
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:24.243
+!MESSAGE [Info]	[fetchCompletions] Request 17f8047b-3e02-46a6-a5e3-d7d000a2a4b4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 220.83660000003874ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:24.382
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:24.688
+!MESSAGE [Info]	[fetchCompletions] Request 749228c9-796a-4d30-bfac-3c3f4e07335d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 262.7944000000134ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:24.708
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:10:30.644
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:10:30.644
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:10:30.645
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:10:30.646
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:30.856
+!MESSAGE [Info]	[fetchCompletions] Request 2c2c177b-1b0b-419a-accb-a874d3815ac2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 276.09700000006706ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:31.194
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:32.382
+!MESSAGE [Info]	[fetchCompletions] Request a76c3f93-822b-482a-9f90-d6f39b7241fb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 819.658900000155ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:32.383
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:32.794
+!MESSAGE [Info]	[fetchCompletions] Request 6eb40884-5d40-419d-a406-b14fd6e1fd32 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 320.890199999325ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:33.216
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:34.469
+!MESSAGE [Info]	[fetchCompletions] Request 7e2f3c28-b0ae-460a-8079-9dc51b764030 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1218.770599999465ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:34.471
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:35.138
+!MESSAGE [Info]	[fetchCompletions] Request b2881965-e4e3-445b-bba5-3103d1cb4a73 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 255.1094000004232ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:35.415
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:35.689
+!MESSAGE [Info]	[fetchCompletions] Request 081d05ba-57cf-4379-bc99-3e69649eaff1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.95359999965876ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:35.702
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:38.166
+!MESSAGE [Info]	[fetchCompletions] Request aeb9631e-b4ee-46b2-9773-123517dc9e84 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 234.26869999989867ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:38.180
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:39.523
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:40.328
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:49.600
+!MESSAGE [Info]	[fetchCompletions] Request d9526868-1de9-4c83-829f-5f3cd64688bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 260.8833999997005ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:49.665
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:49.926
+!MESSAGE [Info]	[fetchCompletions] Request aee71b34-cccc-4061-890a-1d13491f32eb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 228.3863000003621ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:49.979
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:50.552
+!MESSAGE [Info]	[fetchCompletions] Request 08ec6df9-8235-4876-b5e8-82b9639d99c2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 243.1172000002116ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:10:50.650
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:00.278
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:00.279
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:00.280
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:00.281
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.277
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.279
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.280
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.281
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.917
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.919
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.920
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:11:17.921
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:18:03.752
+!MESSAGE [Info] Document is null for editor: jacoco.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:18:03.753
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///D:/SBMS_Practice/Spring-REST/05-spring-boot-rest-irctc/target/site/jacoco/jacoco.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:19:21.087
+!MESSAGE [Info] Document is null for editor: jacoco-sessions.html
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:19:21.088
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///D:/SBMS_Practice/Spring-REST/05-spring-boot-rest-irctc/target/site/jacoco/jacoco-sessions.html
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:19:41.793
+!MESSAGE [Info] Language ID not found for extension: html
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:19:42.824
+!MESSAGE [Info]	[default] Context provider relatedFilesShim exceeded time budget of 150ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:19:43.596
+!MESSAGE [Info]	[fetchCompletions] Request ecb66eb6-3ea5-4f42-89dc-7f9b254d65b5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 765.2459000004455ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:19:43.597
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:19:46.981
+!MESSAGE [Info]	[fetchCompletions] Request 6a2250a0-9baa-465b-a5d1-f554a4233abd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 241.04789999965578ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:19:46.981
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:31:26.770
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/235c6cb9-d25f-4632-98c8-f3c8a7eb23da
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:31:32.873
+!MESSAGE [Info]	[fetchChat] Request fbfd6229-3d29-4563-99e5-150417d3db60 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 6088.916000000201ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:17.322
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:33:17.863
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:33:17.865
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:33:17.865
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:33:17.866
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:20.627
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/235c6cb9-d25f-4632-98c8-f3c8a7eb23da
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:25.938
+!MESSAGE [Info]	[fetchChat] Request 0d6f447d-7cd7-40b5-8576-270bfbd51449 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 5985.64130000025ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:27.004
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:27.401
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/235c6cb9-d25f-4632-98c8-f3c8a7eb23da
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:33:34.759
+!MESSAGE [Info]	[fetchChat] Request 230cc9c9-54fc-45ae-9fc8-074027667470 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 7643.6569000007585ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:35:06.873
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:35.070
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:35.071
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:35.071
+!MESSAGE [Info]	[fetchCompletions] Request 3f94a883-aeca-4362-a44a-f878c3343d03 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1031.4113999996334ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:36.154
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 52054 prompt, 3228 completion, 35968 cached (cache rate: 69.1%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:37.165
+!MESSAGE [Info]	[fetchChat] Request 3dc2bd77-bff3-438e-a077-ba83cfe6dddb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1178.032300000079ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:35:37.452
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:35:46.291
+!MESSAGE [Info] Document is null for editor: jacoco.exec
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:35:46.293
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///D:/SBMS_Practice/Spring-REST/05-spring-boot-rest-irctc/target/jacoco.exec
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:35:46.452
+!MESSAGE [Info] Document is null for editor: index.html
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:35:46.454
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///D:/SBMS_Practice/Spring-REST/05-spring-boot-rest-irctc/target/site/jacoco/index.html
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:37:08.329
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:37:08.331
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:37:08.332
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:37:08.333
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:39:10.477
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:39:10.478
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:39:10.479
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:39:10.480
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:44:01.430
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:44:01.431
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:44:01.432
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:44:01.433
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:44:07.938
+!MESSAGE [Info]	[fetchCompletions] Request 048b4385-ed33-4063-b760-83b4a81f071b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 541.4212999995798ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:44:07.999
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:46:48.026
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:46:53.163
+!MESSAGE [Info]	[fetchChat] Request 2d1a1e27-bb1f-4a89-8c96-ff08f49b123b at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 5203.630099999718ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:02.775
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:03.077
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:04.717
+!MESSAGE [Info]	[fetchChat] Request 64bcffb1-f9af-4a84-8e7c-fe64bba9622c at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1963.3155000004917ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:05.636
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:05.960
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:07.863
+!MESSAGE [Info]	[fetchChat] Request 7110718b-1682-423c-bf09-5c0e4d00bbac at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2005.1751000005752ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:08.353
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:08.663
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:10.361
+!MESSAGE [Info]	[fetchChat] Request fc8a63ee-f51e-4e8d-9501-462db68c918e at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 2033.3379000006244ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:11.196
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:11.508
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:16.604
+!MESSAGE [Info]	[fetchChat] Request 54e55f91-07c0-4418-adbc-95b90e6c9312 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 5319.055999999866ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:46.651
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:47:47.135
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:47:47.136
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:47:47.137
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:47:47.138
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:49.231
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:47:53.278
+!MESSAGE [Info]	[fetchChat] Request f9d23268-6731-4fe8-a479-cda41151e19c at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 4678.787199999206ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:05.742
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:06.063
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/6bb1ecbc-7087-49b1-942c-97b40ecb03c9
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:09.021
+!MESSAGE [Info]	[fetchChat] Request 1070f95f-8d79-41de-b581-9acd073ba9fd at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 3025.8876999998465ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:48:21.109
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:35.317
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:35.318
+!MESSAGE [Info]	[fetchCompletions] Request 1f1aabea-7a45-4fdd-be2c-d44412dbc4ce at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 500.5841000005603ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:35.450
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 142787 prompt, 1500 completion, 119040 cached (cache rate: 83.4%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:37.568
+!MESSAGE [Info]	[fetchChat] Request 86ef1ff6-e1f1-422f-81b3-e2cf850bfadb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2387.7868999997154ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:48:39.075
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:25.557
+!MESSAGE [Info]	[fetchCompletions] Request 171021a5-e88c-4c64-ae44-92833f2420d1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 276.7131000002846ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:25.627
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:27.198
+!MESSAGE [Info]	[fetchCompletions] Request 55c10fef-4a9f-49e5-900d-24b472036003 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 281.26729999948293ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:27.276
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:27.569
+!MESSAGE [Info]	[fetchCompletions] Request a984e3e0-8c65-4a27-ab63-a2d87fb22313 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 275.09700000006706ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:27.580
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:29.601
+!MESSAGE [Info]	[fetchCompletions] Request be2b2a54-dcd4-4b94-a0f7-fd7b3f59325c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 249.5676999995485ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:29.676
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:31.092
+!MESSAGE [Info]	[fetchCompletions] Request 4e19098d-fcd6-4b3b-8320-3a41b646433e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 239.86259999964386ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:31.160
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:31.623
+!MESSAGE [Info]	[fetchCompletions] Request 78618b2f-b512-4eea-8828-7ec35ca473fa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 251.9265000000596ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:31.691
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:32.035
+!MESSAGE [Info]	[fetchCompletions] Request 8c13c276-265a-4f79-9626-74e96d74fcc3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 273.4103000005707ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:32.036
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:32.316
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:32.316
+!MESSAGE [Info]	[fetchCompletions] Request 382a983d-cb9b-4c36-9fe2-7bd9ebd85949 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 233.9378000004217ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:34.696
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:34.696
+!MESSAGE [Info]	[fetchCompletions] Request 4d1cb4b2-1b13-4eb8-808d-77b67d4ffa6b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 245.626600000076ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:51.062
+!MESSAGE [Info]	[fetchCompletions] Request 35da2371-b4f0-4c6d-89bd-0c8a94b120df at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 256.03580000065267ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:51.133
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:51.463
+!MESSAGE [Info]	[fetchCompletions] Request 829021c6-71ca-46aa-8594-0d09003bc6aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 300.39520000014454ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:51.543
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:52.064
+!MESSAGE [Info]	[fetchCompletions] Request 01377b29-d133-4eaf-b6d9-3b630afa8d54 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.54119999986142ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:52.250
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:52.510
+!MESSAGE [Info]	[fetchCompletions] Request 56a41e41-f6b4-4ef6-95e5-6ecb90b9941e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 231.34560000058264ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:52.613
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:52.991
+!MESSAGE [Info]	[fetchCompletions] Request a09338d4-241f-4d67-9833-48294af414e5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 243.44809999968857ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:53.058
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:54.039
+!MESSAGE [Info]	[fetchCompletions] Request 9af563fe-e911-4b2a-b221-28e06925a7ef at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 260.81759999971837ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:54.039
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:50:55.541
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:50:55.542
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:50:55.543
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:50:55.543
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:57.530
+!MESSAGE [Info]	[fetchCompletions] Request 8197792c-43b1-48cb-8bbd-96358051acb1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.32149999961257ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:50:57.594
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:51:48.403
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/949c611a-3751-494e-8672-cf94b3776c81
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:52:01.502
+!MESSAGE [Info]	[fetchChat] Request 97936f48-455e-4b54-87bd-7778f741e820 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 13270.996599999256ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:03.167
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 23279 prompt, 1934 completion, 19584 cached (cache rate: 84.1%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:03.185
+!MESSAGE [Info]	[fetchChat] Request bf05dd61-f0a6-438d-a52b-9c4a7b2f6be9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1529.2621999997646ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:03.351
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:49.494
+!MESSAGE [Info]	[fetchCompletions] Request 8b81c495-8c8a-4732-8c74-c53433ce9d56 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 553.0487999999896ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:49.556
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:49.912
+!MESSAGE [Info]	[fetchCompletions] Request bb89e6f9-93dd-4cf0-b62c-e3860fdc9538 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 246.40519999992102ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:50.938
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [content_filter]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:51.237
+!MESSAGE [Info]	[fetchCompletions] Request e3d04bc4-3875-4780-8150-23667aa0e97c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 240.6920000007376ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:56:51.349
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [content_filter]
+
+!ENTRY org.eclipse.jface 2 0 2026-04-10 18:56:55.737
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-04-10 18:56:55.737
+!MESSAGE A conflict occurred for CTRL++:
+Binding(CTRL++,
+	ParameterizedCommand(Command(org.eclipse.ui.edit.text.zoomIn,Zoom In,
+		Zoom in text, increase default font size for text editors,
+		Category(org.eclipse.ui.category.textEditor,Text Editing,Text Editing Commands,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.ui.edit.text.zoomIn"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.textEditorScope,,,system)
+Binding(CTRL++,
+	ParameterizedCommand(Command(com.microsoft.copilot.eclipse.commands.increaseChatFontSize,Increase Chat Font Size,
+		Increase the font size in Chat,
+		Category(com.microsoft.copilot.eclipse.ui.githubCopilot,GitHub Copilot,null,true),
+		WorkbenchHandlerServiceHandler("com.microsoft.copilot.eclipse.commands.increaseChatFontSize"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	com.microsoft.copilot.eclipse.chatViewContext,,,system)
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-04-10 18:56:55.737
+!MESSAGE A conflict occurred for CTRL+-:
+Binding(CTRL+-,
+	ParameterizedCommand(Command(org.eclipse.ui.edit.text.zoomOut,Zoom Out,
+		Zoom out text, decrease default font size for text editors,
+		Category(org.eclipse.ui.category.textEditor,Text Editing,Text Editing Commands,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.ui.edit.text.zoomOut"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.textEditorScope,,,system)
+Binding(CTRL+-,
+	ParameterizedCommand(Command(com.microsoft.copilot.eclipse.commands.decreaseChatFontSize,Decrease Chat Font Size,
+		Decrease the font size in Chat,
+		Category(com.microsoft.copilot.eclipse.ui.githubCopilot,GitHub Copilot,null,true),
+		WorkbenchHandlerServiceHandler("com.microsoft.copilot.eclipse.commands.decreaseChatFontSize"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	com.microsoft.copilot.eclipse.chatViewContext,,,system)
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-04-10 18:56:55.737
+!MESSAGE A conflict occurred for CTRL+=:
+Binding(CTRL+=,
+	ParameterizedCommand(Command(org.eclipse.ui.edit.text.zoomIn,Zoom In,
+		Zoom in text, increase default font size for text editors,
+		Category(org.eclipse.ui.category.textEditor,Text Editing,Text Editing Commands,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.ui.edit.text.zoomIn"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.textEditorScope,,,system)
+Binding(CTRL+=,
+	ParameterizedCommand(Command(com.microsoft.copilot.eclipse.commands.increaseChatFontSize,Increase Chat Font Size,
+		Increase the font size in Chat,
+		Category(com.microsoft.copilot.eclipse.ui.githubCopilot,GitHub Copilot,null,true),
+		WorkbenchHandlerServiceHandler("com.microsoft.copilot.eclipse.commands.increaseChatFontSize"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	com.microsoft.copilot.eclipse.chatViewContext,,,system)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:58:45.671
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/d171e695-3f0c-49ff-99bd-6831d0b295d2
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:14.802
+!MESSAGE [Info]	[fetchChat] Request 01fea1cd-00d2-45d5-81a9-d30328ff8e66 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 29122.09200000018ms
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:17.646
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:17.647
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:17.648
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:17.650
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:18.244
+!MESSAGE [Info]	[fetchCompletions] Request 7309ceed-aafa-447a-862a-5bad71edda79 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 634.6246000006795ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:18.245
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:18.475
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:18.970
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:18.971
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:18.972
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:18.973
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:20.153
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/d171e695-3f0c-49ff-99bd-6831d0b295d2
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:21.643
+!MESSAGE [Info]	[fetchChat] Request dc41d31d-a107-49b5-afd6-89c5716e5723 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1828.7673000004143ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:23.142
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:23.578
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/d171e695-3f0c-49ff-99bd-6831d0b295d2
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 18:59:24.767
+!MESSAGE [Info]	[fetchChat] Request ec4d1a9a-a106-44d9-bd0b-37c2ae1beec8 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1315.5901000006124ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:59:33.855
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:59:40.490
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-04-10 18:59:45.491
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:52.477
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:52.478
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:52.479
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 18:59:52.480
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.606
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 80793 prompt, 2005 completion, 57088 cached (cache rate: 70.7%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.607
+!MESSAGE [Info]	[fetchCompletions] Request 3d2492fe-32c3-470d-8016-0fa08981e622 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1692.0032999999821ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.607
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.608
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.609
+!MESSAGE [Info]	[fetchCompletions] Request 8869ec1f-f455-4683-aa2d-c2236f41c13c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 300.8393000001088ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.736
+!MESSAGE [Info]	[fetchChat] Request 15ceb788-8398-4b88-828d-6ea10c6a9311 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1332.025899999775ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:00:33.948
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:01:13.678
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:01:50.349
+!MESSAGE [Info]	[fetchCompletions] Request 7a798460-0776-438f-9a42-d2283f544349 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 285.14850000012666ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:01:50.353
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:12.402
+!MESSAGE [Info]	[fetchCompletions] Request 3e86eaf2-872c-483d-b2e9-2b45fd9a4a8a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 268.63840000052005ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:12.466
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:14.228
+!MESSAGE [Info]	[fetchCompletions] Request db9126b5-c25e-45d5-b833-d9db93446cc1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 250.23890000022948ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:15.976
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:16.277
+!MESSAGE [Info]	[fetchCompletions] Request 63bdbdd0-3549-4f66-9eac-c0ef7d5db8c4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 256.97399999946356ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:16.283
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:34.628
+!MESSAGE [Info]	[fetchCompletions] Request d0f4779d-5b8b-428e-99a2-097baa3141af at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 247.31880000047386ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:34.629
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:37.015
+!MESSAGE [Info]	[fetchCompletions] Request 610e6403-d2d2-4311-a1eb-5e0c79cc6fc4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 246.48519999999553ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:02:37.016
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:20.470
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:20.472
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:20.473
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:20.474
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:46.987
+!MESSAGE [Info]	[fetchCompletions] Request a4b8729e-b67f-47be-b3b9-8ec75cf0950f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 285.99629999976605ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:47.060
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:49.455
+!MESSAGE [Info]	[fetchCompletions] Request 22d1fcf0-60b9-44dc-a90d-7d0c50620676 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 867.1004999997094ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:50.750
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:51.010
+!MESSAGE [Info]	[fetchCompletions] Request 4adf6998-aae5-4564-8314-1e5ed48a2ce2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 244.84090000018477ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:52.308
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:52.338
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:52.339
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:52.340
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:03:52.341
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:52.606
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:03:52.606
+!MESSAGE [Info]	[fetchCompletions] Request 8b8dda73-0954-4f12-8b35-df6d1f74ef05 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 223.27380000054836ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:03.260
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:04.064
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:10.406
+!MESSAGE [Info]	[fetchCompletions] Request edf12a5a-b6fc-49ef-b258-b32f563a7c43 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 254.87050000019372ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:10.472
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:11.591
+!MESSAGE [Info]	[fetchCompletions] Request d3e75bb9-181c-4f3f-a39d-c85e88c81773 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 262.10210000071675ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:11.597
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:25.483
+!MESSAGE [Info]	[fetchCompletions] Request 50469eca-c1ee-48bd-be7f-5c9e596693e0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 258.7188999997452ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:26.822
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:27.097
+!MESSAGE [Info]	[fetchCompletions] Request d96196ff-97ec-4e32-8111-2f5400646b3b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 257.4610999999568ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:28.433
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:28.731
+!MESSAGE [Info]	[fetchCompletions] Request fd844d56-9c36-4ab1-89d5-8d6b2650b63c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 264.7386999996379ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:30.135
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:30.410
+!MESSAGE [Info]	[fetchCompletions] Request 0ee5759d-06bb-4831-946c-a1e0f2248528 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 237.9990999996662ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:30.479
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 19:04:54.614
+!MESSAGE Could not get if the workspace folder capability is supported due to timeout after 1 second
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 19:04:54.915
+!MESSAGE Could not get code actions due to timeout after 300 milliseconds in `textDocument/codeAction`
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:57.336
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:57.336
+!MESSAGE [Info]	[fetchCompletions] Request 2c54123f-0ed8-4e23-8a3e-2e3eb4f3ab38 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 386.41469999961555ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:59.626
+!MESSAGE [Info]	[fetchCompletions] Request 9b75987a-0ee7-4814-8082-c68ced604195 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1521.3681000005454ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:04:59.626
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:05:37.909
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/da9548e1-eee0-45d8-b0e3-553a60a7074d
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:05:51.358
+!MESSAGE [Info]	[fetchChat] Request b8239e8f-fb7e-445b-a482-45dcc99a3cf4 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 13301.607699999586ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:07:44.308
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:07:44.810
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:07:44.812
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:07:44.813
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:07:44.814
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:07:46.469
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/da9548e1-eee0-45d8-b0e3-553a60a7074d
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:07:48.165
+!MESSAGE [Info]	[fetchChat] Request acc57516-513e-4872-973b-379e68f151c7 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1957.9145999997854ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:08:37.021
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 59111 prompt, 2208 completion, 51328 cached (cache rate: 86.8%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:08:37.021
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:08:37.023
+!MESSAGE [Info]	[fetchChat] Request 18279b53-a791-4615-8708-a137c4b1ed3e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1319.4193000001833ms
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:09:37.966
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:09:37.967
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:09:37.968
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:09:37.969
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:09:59.781
+!MESSAGE [Info]	[fetchCompletions] Request 13281aaf-5b7d-445c-8d33-7abfaf173346 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 629.2873999997973ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:09:59.783
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:10:01.067
+!MESSAGE [Info]	[fetchCompletions] Request e4c636c9-49f9-4319-b829-396f4838add6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 262.2441999996081ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:10:01.072
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:11:18.657
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/bdf09c6a-bed5-4e45-8346-0df16a3a04a6
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:11:52.183
+!MESSAGE [Info]	[fetchChat] Request 825057fe-991f-4c79-9e30-1e86659d4f95 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 33723.349399999715ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:02.286
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:12:02.880
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:12:02.881
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:12:02.882
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:12:02.883
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:04.924
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/bdf09c6a-bed5-4e45-8346-0df16a3a04a6
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:06.085
+!MESSAGE [Info]	[fetchChat] Request c7089c80-36c0-40f4-9ac1-8e4287855170 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1695.974700000137ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:07.600
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:08.280
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/bdf09c6a-bed5-4e45-8346-0df16a3a04a6
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:11.133
+!MESSAGE [Info]	[fetchChat] Request 5d219da8-2f96-4ae3-beea-58b6097cfea0 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 3072.4906000001356ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:27.436
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 95145 prompt, 2412 completion, 91776 cached (cache rate: 96.5%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:27.436
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:12:27.438
+!MESSAGE [Info]	[fetchChat] Request 56b1351e-acbc-45a9-bbd9-9d27d6ec3994 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1183.102999999188ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:42:11.619
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:42:13.041
+!MESSAGE [Info]	[fetchCompletions] Request fd57ede1-d31f-49c3-a845-0c05a2e7cb88 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 548.2176000010222ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:42:13.106
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:45:24.095
+!MESSAGE [Info]	[fetchCompletions] Request 54b8ba84-6a0c-460f-a6e5-1b7902b36cd8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1440.8558000009507ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:45:24.167
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:45:33.660
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:45:33.661
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:45:33.661
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:45:33.662
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:09.124
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/c72038ba-f93d-4d7a-acfb-61e994e89dd3
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:41.260
+!MESSAGE [Info]	[fetchChat] Request ed0866ba-fae7-4022-b5dc-20c42d79a314 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 32121.531400000677ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:45.157
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:49:45.796
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:49:45.810
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:49:45.812
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:49:45.812
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:48.702
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/c72038ba-f93d-4d7a-acfb-61e994e89dd3
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:49.949
+!MESSAGE [Info]	[fetchChat] Request 77806601-4cec-4c87-91ae-5b296a8ec224 at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1710.3680000007153ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:51.198
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:52.049
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 4fce4909-b493-4c0b-9b69-03c13b0b89d1/c72038ba-f93d-4d7a-acfb-61e994e89dd3
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:49:52.975
+!MESSAGE [Info]	[fetchChat] Request 218b2142-032d-4a67-ad13-16b4a42199db at <https://api.individual.githubcopilot.com/responses> finished with 200 status after 1346.1409999988973ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:50:12.150
+!MESSAGE [Info]	[roundMetricsTracker] Turn token usage: 101422 prompt, 1797 completion, 68224 cached (cache rate: 67.3%)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:50:12.160
+!MESSAGE [Info]	[fetchChat] Request 002ccaad-5f58-4e64-b0a9-ea47c164ae0c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1386.6976000014693ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:50:12.340
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:50.950
+!MESSAGE [Info]	[fetchCompletions] Request f774a06e-8420-4c73-802f-42ebd5c6dc5c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 988.8829999994487ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:51.601
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:53.024
+!MESSAGE [Info]	[fetchCompletions] Request d484eae9-39c3-4b64-98ce-03bf4209c814 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1400.2642999999225ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:53.025
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:54.585
+!MESSAGE [Info]	[fetchCompletions] Request a73bdf0d-cb78-4dc9-8a85-9df1ea584deb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1265.4605999998748ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:55:54.585
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:02.186
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:02.983
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:05.853
+!MESSAGE [Info]	[fetchCompletions] Request 30b80eef-0c66-44be-9d0c-5f72bff67a06 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 273.39299999922514ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:05.921
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:10.182
+!MESSAGE [Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-04-10 19:56:10.758
+!MESSAGE [Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-04-10 19:56:13.928
+!MESSAGE Could not get hover region due to timeout after 1000 milliseconds
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:56:50.658
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:56:50.659
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:56:50.660
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:56:50.661
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:01.754
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:01.755
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:01.755
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:01.756
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:02.376
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:02.378
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:02.378
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:02.379
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:14.000
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:14.001
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:14.002
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:14.003
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.095
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.096
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.098
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.099
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.687
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.688
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.688
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 19:57:29.689
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:08.139
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:08.141
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:08.142
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:08.143
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:29.416
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:29.416
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:29.420
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:29.420
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:30.076
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:30.078
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:30.078
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-04-10 20:06:30.081
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.equinox.security 1 0 2026-04-10 20:20:21.547
+!MESSAGE New keyring password generated. 
+
+!ENTRY org.eclipse.egit.core 4 0 2026-04-10 20:20:37.223
+!MESSAGE An exception occurred during push on URI https://github.com/Nagarjuna11421/SpringBoot-Microservices-Topic-wise-Programs.git: https://github.com/Nagarjuna11421/SpringBoot-Microservices-Topic-wise-Programs.git: not authorized
+!STACK 0
+org.eclipse.jgit.errors.TransportException: https://github.com/Nagarjuna11421/SpringBoot-Microservices-Topic-wise-Programs.git: not authorized
+	at org.eclipse.jgit.transport.TransportHttp.connect(TransportHttp.java:695)
+	at org.eclipse.jgit.transport.TransportHttp.connect(TransportHttp.java:637)
+	at org.eclipse.jgit.transport.TransportHttp.openPush(TransportHttp.java:541)
+	at org.eclipse.jgit.transport.PushProcess.execute(PushProcess.java:140)
+	at org.eclipse.jgit.transport.Transport.push(Transport.java:1533)
+	at org.eclipse.egit.core.op.PushOperation.run(PushOperation.java:269)
+	at org.eclipse.egit.ui.internal.push.PushJob.performJob(PushJob.java:86)
+	at org.eclipse.egit.ui.internal.jobs.RepositoryJob.run(RepositoryJob.java:59)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.egit.ui 4 0 2026-04-10 20:20:37.228
+!MESSAGE Can't connect to any repository: https://github.com/Nagarjuna11421/SpringBoot-Microservices-Topic-wise-Programs.git (https://github.com/Nagarjuna11421/SpringBoot-Microservices-Topic-wise-Programs.git: not authorized)

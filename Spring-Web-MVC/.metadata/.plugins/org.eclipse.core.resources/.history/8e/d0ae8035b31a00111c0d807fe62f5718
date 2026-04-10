@@ -1,5 +1,0 @@
-package com.spring.web.interceptor;
-
-public class RequestLogInterceptor {
-
-}

@@ -1,9 +1,0 @@
-package com.spring.web.service;
-
-import com.spring.web.binding.Student;
-
-public interface StudentService {
-	
-	public void enroleStudent(Student student);
-
-}

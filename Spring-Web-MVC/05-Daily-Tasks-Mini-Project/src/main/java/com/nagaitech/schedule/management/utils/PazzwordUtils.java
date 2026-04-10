@@ -7,7 +7,7 @@ import java.util.Base64;
 
 public class PazzwordUtils {
 	
-	public static String encryptPzwd(String input) throws NoSuchAlgorithmException {
+	public static String encryptPzwd(String input) throws NoSuchAlgorithmException  {
         // 1. Initialize MessageDigest for SHA-256
         MessageDigest digest = MessageDigest.getInstance("SHA-256");
         

@@ -1,6 +1,0 @@
-package com.spring.web.mailer;
-
-
-public class MailController {
-
-}

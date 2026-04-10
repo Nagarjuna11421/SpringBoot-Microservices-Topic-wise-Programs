@@ -1,5 +1,0 @@
-package com.spring.web.exceptionhandler;
-
-public class DemoExceptionHandler {
-
-}
